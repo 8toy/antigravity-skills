@@ -306,7 +306,7 @@ bash install.sh --rust
 
 ```text
 "Make a 45-second film in the Watercolor Brush style about coffee"
-"Make a docucast documentary about how UPI works"
+"Make a 7-minute docucast documentary about Isaac Newton"
 "/vox map explainer: why planes avoid Tibet"
 "/ig-reel write a Reel about AI agents in 2027"
 ```
