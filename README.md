@@ -20,8 +20,8 @@
 </p>
 
 <p>
-  <strong>Stop duct-taping prompts for every video, animation, and Instagram post.</strong><br />
-  Install 30 creator &amp; growth skills in one symlink command — backed by a <strong><code>3.3 MB</code> standalone Rust CLI</strong>.
+  <strong>Stop rewriting creator prompts: 30 skills, 16 animations, 1 Rust CLI.</strong><br />
+  Layered documentaries, <code>/vox</code> paper maps, and Instagram growth — one symlink install, <strong><code>3.3 MB</code> binary</strong>.
 </p>
 
 <p>
