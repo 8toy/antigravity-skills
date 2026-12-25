@@ -1,0 +1,6 @@
+# Mark bundled upstream suites as vendored for GitHub Linguist so the
+# language bar highlights this repository's own Rust CLI and installer.
+animation-skills/** linguist-vendored
+docucast/** linguist-vendored
+instagram-skills/** linguist-vendored
+docs/images/** linguist-generated
