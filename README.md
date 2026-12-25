@@ -10,22 +10,26 @@
   <a href="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml"><img src="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="rust-cli/"><img src="https://img.shields.io/badge/CLI-Rust_1.100-F59E0B?style=flat&logo=rust&logoColor=white" alt="Rust CLI" /></a>
   <a href="#skill-catalog"><img src="https://img.shields.io/badge/skills-30-38BDF8?style=flat" alt="30 skills" /></a>
-  <a href="LICENSES/"><img src="https://img.shields.io/badge/license-MIT-10B981?style=flat" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-10B981?style=flat" alt="MIT License" /></a>
   <a href="https://t.me/PythonBotz"><img src="https://img.shields.io/badge/channel-PythonBotz-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
   <a href="https://t.me/TagCost"><img src="https://img.shields.io/badge/owner-%40TagCost-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Owner @TagCost" /></a>
 </p>
 
 <p>
-  <strong>One clone. One symlink installer. 30 production creator skills + a <code>3.3 MB</code> Rust CLI.</strong><br />
-  Go from raw topic to layered documentary, code-animated Reel, linted caption, and DM delivery kit.
+  <strong>Stop duct-taping prompts for every video, animation, and Instagram post.</strong><br />
+  Install 30 creator &amp; growth skills in one symlink command — backed by a <strong><code>3.3 MB</code> standalone Rust CLI</strong>.
 </p>
 
 <p>
-  <a href="#highlights"><strong>Highlights</strong></a> &nbsp;·&nbsp;
-  <a href="#showcase"><strong>Showcase</strong></a> &nbsp;·&nbsp;
+  <sub>Works with any <code>SKILL.md</code>-compatible agent:&nbsp; <strong>Claude Code</strong> · <strong>Antigravity</strong> · <strong>Codex</strong> · <strong>Cursor</strong> · <strong>Windsurf</strong></sub>
+</p>
+
+<p>
+  <a href="#live-output"><strong>Live Output</strong></a> &nbsp;·&nbsp;
+  <a href="#which-skill-to-pick"><strong>Pick a Skill</strong></a> &nbsp;·&nbsp;
+  <a href="#before--after"><strong>Before / After</strong></a> &nbsp;·&nbsp;
   <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;·&nbsp;
   <a href="#benchmarks"><strong>Benchmarks</strong></a> &nbsp;·&nbsp;
-  <a href="#ag-ig-rust-cli"><strong>Rust CLI</strong></a> &nbsp;·&nbsp;
   <a href="#skill-catalog"><strong>30 Skills</strong></a> &nbsp;·&nbsp;
   <a href="#faq"><strong>FAQ</strong></a> &nbsp;·&nbsp;
   <a href="#community"><strong>Community</strong></a>
@@ -35,46 +39,36 @@
 
 ---
 
-## Highlights
+## Live Output
+
+Two real end-to-end productions built directly with the skills in this repo — zero manual timeline editing.
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-<h3>Documentaries</h3>
-<p><strong><code>docucast/</code></strong> — 1 full pipeline</p>
-<p>Builds multi-layer story documentaries with painted plates, transparent cut-outs, kinetic captions, code-synthesized SFX/music, and Remotion rendering.</p>
-
+<th align="center" width="32%">Animated Reel (<code>9:16</code> · <code>44.8s</code>)</th>
+<th align="center" width="68%">Layered Documentary (<code>16:9</code> · <code>9:59</code> Hindi)</th>
+</tr>
+<tr>
+<td align="center">
+  <img src="docs/images/showcase-demo.gif" width="260" alt="Animated demo cycling through hook, 3D Vox Europe paper map, torn paper-cut clipping, and hard off-switch scene" />
+  <br /><sub><code>docucast</code> + <code>/vox</code> + <code>ig-reel</code> · <code>-14.0 LUFS</code></sub>
 </td>
-<td width="33%" valign="top">
-
-<h3>Code Animations</h3>
-<p><strong><code>animation-skills/</code></strong> — 16 styles</p>
-<p>Ready-to-render <code>/vox</code> paper maps, <code>/graph</code> count-ups, <code>/dan-koe</code> line art, <code>/kurzgesagt</code> explainers, 3D <code>/breakdown</code> teardowns, and more in Three.js &amp; GSAP.</p>
-
-</td>
-<td width="33%" valign="top">
-
-<h3>Instagram + Rust CLI</h3>
-<p><strong><code>instagram-skills/</code></strong> — 13 skills</p>
-<p>Hook scoring, beat timing, 125-char caption linting, slop removal, and swipe files — backed by <strong><code>ag-ig</code></strong>, a zero-runtime-dep Rust binary up to <strong>9.6× faster</strong>.</p>
-
+<td align="center">
+  <img src="docs/images/showcase-docucast.jpg" width="100%" alt="UPI Hindi documentary frame showing heritage bank plate, transparent cutout character, Hindi date badge, and floating polaroid" />
+  <br /><sub><code>docucast</code> painted plate + cutout + Polaroid + dust motes · <code>-14.0 LUFS</code></sub>
 </td>
 </tr>
 </table>
 
-> **Why symlinks?** `install.sh` symlinks each skill instead of copying folders, so relative assets keep working out of the box (`animation-skills/skills/*/build.py` → `../../kit`, `swipe.py` → `../ig-reel/hooks.json`).
+<details>
+<summary><strong>Explore full storyboard, <code>/vox</code> 3D paper map, torn paper-cuts &amp; style sheets</strong></summary>
 
----
-
-## Showcase
-
-Real `1080×1920` output built end-to-end by combining `docucast`, `animation-skills`, and `instagram-skills`.
+<br />
 
 <table>
 <tr>
 <th align="center" width="70%">15-Frame Reel Storyboard</th>
-<th align="center" width="30%">9:16 Cover</th>
+<th align="center" width="30%">Clean 9:16 Cover</th>
 </tr>
 <tr>
 <td align="center"><img src="docs/images/showcase-reel-grid.jpg" width="100%" alt="15-frame storyboard combining docucast plates, Vox paper-cuts, and animated charts" /></td>
@@ -93,11 +87,6 @@ Real `1080×1920` output built end-to-end by combining `docucast`, `animation-sk
 </tr>
 </table>
 
-<details>
-<summary><strong>Preview minimal code-animated style sheets</strong> (<code>/dan-koe</code> · <code>/graph</code> · <code>/minimalistic-graphics</code>)</summary>
-
-<br />
-
 **`/dan-koe`** — minimal branching line art
 ![dan-koe animation sheet](docs/images/style-dan-koe.jpg)
 
@@ -111,33 +100,129 @@ Real `1080×1920` output built end-to-end by combining `docucast`, `animation-sk
 
 ---
 
+## Which Skill to Pick
+
+| What you want to make | Start with | What you get |
+| --- | --- | --- |
+| Full YouTube documentary (4K / 1080p) | `docucast` | Fact log, script, layered plates, SFX/music, Remotion render |
+| Viral map or newspaper explainer | `/vox` | 3D relief paper map, red yarn, push-pins, yellow highlighter |
+| Data / stat reveal clip | `/graph` | Self-drawing curve with synced count-up number |
+| Minimal B&amp;W essay / motion visual | `/dan-koe` · `/minimalistic-graphics` | Crisp branching line art or stepping dot animation |
+| 3D product teardown / science explainer | `/breakdown` · `/kurzgesagt` · `/zach-d-films` | Three.js exploded views, flat vector worlds, or 3D "what if" shorts |
+| Viral Reel script + hook check | `/ig-reel` + `ag-ig hookscore` | 26 hook formulas, beat sheet &amp; `0–100` score in **`7.8 ms`** |
+| De-slop AI writing before posting | `/ig-human` + `ag-ig humanize` | Removes 154 slop words, invisible chars &amp; curly quotes |
+| Caption + keyword DM delivery | `/ig-caption` + `/ig-dm` | 125-char fold preview, 5-tag cap &amp; reply sequences |
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Documentaries
+**`docucast/`** — 1 full pipeline  
+Painted plates, transparent cut-outs, kinetic captions, procedural SFX/music (`sfx.py`, `music.py`), and Remotion rendering.
+
+</td>
+<td width="33%" valign="top">
+
+### Code Animations
+**`animation-skills/`** — 16 styles  
+Pure-code WebGL/Three.js, GSAP &amp; Canvas styles rendered via Playwright Chromium — no paid video credits required.
+
+</td>
+<td width="33%" valign="top">
+
+### Instagram + Rust CLI
+**`instagram-skills/`** — 13 skills  
+End-to-end growth stack + **`ag-ig`**, a single-binary Rust CLI up to **9.6× faster** than stdlib Python with zero runtime deps.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Before / After
+
+Real output from running `ag-ig humanize` + `ag-ig detect` on a typical AI-written draft (`0.0` slop score → **`100.0`** in one command):
+
+<table>
+<tr>
+<th width="50%">Before — <code>HUMAN SCORE 14.7 (FLAGGED)</code></th>
+<th width="50%">After <code>ag-ig humanize</code> — <code>54.2 (REVIEW)</code></th>
+</tr>
+<tr>
+<td valign="top">
+
+```text
+In today’s fast-paced world, let’s delve
+into the game-changing landscape of AI
+agents—it’s not just a tool, it’s a
+revolutionary paradigm shift! Moreover,
+seamlessly leverage cutting-edge
+workflows to unlock your full potential
+and elevate your content game.[ZWSP]
+
+Furthermore, here’s a comprehensive
+tapestry of actionable insights to
+supercharge your journey in 2027.
+```
+
+- **16 slop terms** (`delve into`, `game-changing`, `tapestry`, `leverage`, ...)
+- **7 fingerprint tells** (`1 U+200B`, `1 em dash`, `5 curly quotes`)
+- `SLOP DENSITY: 0.0` · `FINGERPRINT: 0.0`
+
+</td>
+<td valign="top">
+
+```text
+Right now, let's look at the big market
+of AI agents, it's not just a tool, it's
+a revolutionary model shift! Also,
+cleanly use new workflows to get your
+full potential and improve your content
+game.
+
+Also, here's a complete mix of actionable
+insights to speed up your process in 2027.
+```
+
+- **23 machine artefacts removed** (`0` slop terms, `0` invisible chars)
+- **+39.5 points** (`SLOP DENSITY: 100.0` · `FINGERPRINT: 100.0` · `VOICE: 83.4`)
+- Flags `"It's not just X, it's Y"` for manual rewrite — honest, no magic claims
+
+</td>
+</tr>
+</table>
+
+---
+
 ## Quickstart
 
-Get all 30 skills wired up in under 60 seconds:
+Up and running in under 60 seconds:
 
 ```bash
-# 1. Clone and symlink all 30 skills into ~/.claude/skills/
+# 1. Clone & symlink all 30 skills into ~/.claude/skills/
 git clone https://github.com/8toy/antigravity-skills.git ~/antigravity-skills
 cd ~/antigravity-skills
 bash install.sh
 
-# 2. (Optional) Compile the standalone ag-ig Rust CLI → ~/.local/bin/ag-ig
+# 2. (Optional) Compile the 3.3 MB Rust CLI → ~/.local/bin/ag-ig
 bash install.sh --rust
 ```
 
+> **Why symlinks?** `install.sh` links each folder instead of copying, so every relative asset keeps working (`animation-skills/skills/*/build.py` → `../../kit`, `swipe.py` → `../ig-reel/hooks.json`).
+
 ### Installer Flags
 
-| Flag | What it does |
+| Flag | Action |
 | --- | --- |
 | *(none)* | Symlinks all 30 skills into `~/.claude/skills/` (override with `SKILLS_DIR=/path`) |
 | `--rust` | Builds `rust-cli/` in release mode (`3.3 MB` stripped) and links `~/.local/bin/ag-ig` |
-| `--animation-setup` | Installs Three.js, Playwright Chromium, and GSAP into `animation-skills/kit/` |
+| `--animation-setup` | Installs Three.js, Playwright Chromium &amp; GSAP into `animation-skills/kit/` |
 | `--animation-voice` | Same as above, plus optional ~1 GB local English Kokoro/Parakeet voice models |
 | `--docucast-check` | Runs `zsh docucast/scripts/setup.sh check` |
 
-### Try It Immediately
-
-Call any skill by name or slash style inside your assistant prompt:
+### First Prompts to Try
 
 ```text
 "Make a docucast documentary about how UPI works"
@@ -167,7 +252,7 @@ flowchart LR
 
 ## Benchmarks
 
-`ag-ig` is a standalone **`3.3 MB`** Rust 1.100 port of all six Python 3 Instagram CLI scripts with `hooks.json` and `slop.json` embedded via `include_str!` — zero runtime dependencies, **6/6 exact output parity**.
+`ag-ig` is a standalone **`3.3 MB`** Rust 1.100 port of all six Python 3 Instagram CLI tools with `hooks.json` and `slop.json` embedded via `include_str!` — zero runtime dependencies, **6/6 exact output parity**.
 
 <p align="center">
   <img src="docs/images/benchmark-rust-vs-py.png" width="100%" alt="ag-ig Rust vs Python 3 wall-clock execution time benchmark chart" />
@@ -187,8 +272,6 @@ flowchart LR
 ---
 
 ## `ag-ig` Rust CLI
-
-### Real Terminal Output
 
 ```text
 $ ag-ig hookscore --hook "Stop using AI like a 2024 chatbot before 2027 starts."
@@ -246,7 +329,7 @@ CAPTION LINT  ·  201 / 2200 chars  ·  3 hashtags  ·  1 ask(s)
 </details>
 
 <details>
-<summary><strong>Subcommands, flags, exit codes &amp; tests</strong></summary>
+<summary><strong>Subcommands, exit codes &amp; tests</strong></summary>
 
 <br />
 
@@ -260,7 +343,7 @@ CAPTION LINT  ·  201 / 2200 chars  ·  3 hashtags  ·  1 ask(s)
 | `ag-ig swipe` | TSV file / `-` | `--hooks`, `--out <file.md>`, `--json` | `0` ok, `2` invalid input |
 
 ```bash
-# Override embedded data at runtime
+# Override embedded JSON lexicons at runtime
 ag-ig humanize draft.txt -o clean.txt --report --lexicon custom-slop.json
 ag-ig swipe captured.tsv --hooks custom-hooks.json --out ~/.claude/instagram/swipe.md
 
@@ -383,9 +466,11 @@ Core tools need only Git, Bash, and Python 3.9+. Headless Chromium WebGL scenes 
 .
 ├── .github/workflows/ci.yml    # CI: cargo test --locked, symlink test, README link check
 ├── .gitattributes              # Linguist rules: vendored suites excluded, Rust/Shell tracked
+├── LICENSE                     # Root MIT License (+ links to bundled upstream MIT texts)
+├── CONTRIBUTING.md             # PR workflow & local verification commands
 ├── install.sh                  # Unified symlink installer + optional --rust & usage guide
 ├── rust-cli/                   # Standalone Rust CLI (ag-ig v0.1.0) — zero runtime deps
-├── docs/images/                # Hero banner, benchmark chart & verified render showcase
+├── docs/images/                # Hero banner, demo GIF, social preview, chart & renders
 ├── LICENSES/                   # Full MIT license texts for all bundled upstream projects
 ├── docucast/                   # Layered documentary suite (upstream, MIT)
 ├── animation-skills/           # 16 code-animated video styles + kit/ (upstream, MIT)
@@ -398,15 +483,16 @@ Core tools need only Git, Bash, and Python 3.9+. Headless Chromium WebGL scenes 
 
 <div align="center">
 
-If this toolkit saves you editing or scripting time, consider starring the repo and joining the Telegram community.
+<strong>If this toolkit saves you hours of scripting or editing, give it a ⭐ Star so more creators find it.</strong>
 
-<br />
+<br /><br />
 
 | Platform | Handle / Link |
 | --- | --- |
 | **Telegram Channel** | [t.me/PythonBotz](https://t.me/PythonBotz) |
 | **Owner / Contact** | [t.me/TagCost](https://t.me/TagCost) |
 | **GitHub Repo** | [github.com/8toy/antigravity-skills](https://github.com/8toy/antigravity-skills) |
+| **Contributing** | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 Maintained and packaged by **8toy** ([@TagCost](https://t.me/TagCost) · [@PythonBotz](https://t.me/PythonBotz)).
 
@@ -416,10 +502,10 @@ Maintained and packaged by **8toy** ([@TagCost](https://t.me/TagCost) · [@Pytho
 
 ## Upstream Credits & Licenses
 
-This repository bundles three upstream open-source projects, each licensed under the **MIT License**. Original copyright and permission notices remain intact inside each suite directory and under [`LICENSES/`](LICENSES/):
+This repository bundles three upstream open-source projects, each licensed under the **MIT License**. Original copyright and permission notices remain intact inside each suite directory, [`LICENSE`](LICENSE), and under [`LICENSES/`](LICENSES/):
 
 - **`docucast`** — MIT License, Copyright (c) 2026 docucast contributors ([`LICENSES/docucast.MIT.txt`](LICENSES/docucast.MIT.txt)) · <https://github.com/rkstory1/docucast>
 - **`claude-animation-skills`** — MIT License, Copyright (c) 2026 Artem Novitckii ([`LICENSES/claude-animation-skills.MIT.txt`](LICENSES/claude-animation-skills.MIT.txt)) · <https://github.com/artemnovitckii/claude-animation-skills>
 - **`instagram-agent-skill`** — MIT License, Copyright (c) 2026 Jake Schincariol ([`LICENSES/instagram-agent-skill.MIT.txt`](LICENSES/instagram-agent-skill.MIT.txt)) · <https://github.com/Jakeschincariol/instagram-agent-skill>
 
-Repository packaging (`README.md`, `install.sh`, `.gitignore`, `.gitattributes`, CI workflow), showcase documentation, and the `rust-cli/` (`ag-ig`) Rust port of the MIT-licensed `instagram-agent-skill` CLI tools are licensed under the MIT License.
+Repository packaging (`README.md`, `install.sh`, `CONTRIBUTING.md`, `.gitignore`, `.gitattributes`, CI workflow), showcase assets, and the `rust-cli/` (`ag-ig`) Rust port of the MIT-licensed `instagram-agent-skill` CLI tools are licensed under the MIT License.
