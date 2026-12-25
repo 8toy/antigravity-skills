@@ -34,7 +34,7 @@
   <a href="#-animation-skills"><strong>Animations</strong></a> &nbsp;·&nbsp;
   <a href="#-instagram-skills"><strong>Instagram</strong></a> &nbsp;·&nbsp;
   <a href="#stats--benchmarks"><strong>Stats</strong></a> &nbsp;·&nbsp;
-  <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;·&nbsp;
+  <a href="#how-to-install"><strong>How to Install</strong></a> &nbsp;·&nbsp;
   <a href="#upstream-credits--licenses"><strong>Licenses</strong></a>
 </p>
 
@@ -283,16 +283,40 @@ game.
 
 <img src="docs/images/animated-divider.svg" width="100%" alt="" />
 
-## Quickstart
+## How to Install
+
+### Prerequisites
+
+| Requirement | Needed For | Notes |
+| --- | --- | --- |
+| `git` + `bash` | Base install (all 31 skills) | macOS, Linux, or Windows (WSL / Git Bash) |
+| `python3` (`3.11+`) | Python helpers &amp; media pipelines | Included on most systems |
+| `node` (`20+`) + `ffmpeg` | Rendering video/animation suites | `ffmpeg 7+` recommended for `lemo-opuscar` |
+| `zsh` | `docucast` setup script | Optional (`--docucast-check`) |
+| `rustc` / `cargo` | Optional Rust CLIs (`ag-ig`, `ag-lemo`) | Only required if passing `--rust` |
+
+### Step 1 — Clone &amp; Link All 31 Skills
 
 ```bash
-# 1. Clone & symlink all 31 skills into ~/.claude/skills/
 git clone https://github.com/8toy/antigravity-skills.git ~/antigravity-skills
 cd ~/antigravity-skills
 bash install.sh
+```
 
-# 2. (Optional) Compile both Rust CLIs (ag-ig 3.3 MB + ag-lemo 1.1 MB)
+> Using a private fork or already logged into GitHub CLI? Clone with `gh repo clone 8toy/antigravity-skills ~/antigravity-skills`.
+
+`install.sh` symlinks all **31 skills** (`lemo-opuscar`, `docucast`, 16 `animation-skills`, and 13 `instagram-skills`) into `~/.claude/skills/` and prints a quick-start usage guide with creator credit once complete.
+
+### Step 2 — Install Optional Rust CLIs &amp; Suite Dependencies
+
+Pick only the suites you plan to render or accelerate:
+
+```bash
+# Fast Rust CLIs (ag-ig 3.3 MB + ag-lemo 1.1 MB)
 bash install.sh --rust
+
+# Everything in one command
+bash install.sh --rust --lemo-deps --animation-setup --docucast-check
 ```
 
 | Flag | Action |
@@ -300,9 +324,41 @@ bash install.sh --rust
 | *(none)* | Symlinks all 31 skills into `~/.claude/skills/` (override with `SKILLS_DIR=/path`) |
 | `--rust` | Builds `ag-ig` + `ag-lemo` in release mode and links both into `~/.local/bin/` |
 | `--lemo-deps` | Installs `lemo-opuscar` core packages (`three`, `playwright-core`, Chromium, Python venv) |
-| `--animation-setup` | Installs `animation-skills` kit dependencies into `animation-skills/kit/` |
-| `--animation-voice` | Same as above + optional ~1 GB local English Kokoro/Parakeet voice models |
-| `--docucast-check` | Runs `zsh docucast/scripts/setup.sh check` |
+| `--animation-setup` | Installs `animation-skills` kit deps (`Three.js`, Playwright Chromium, GSAP) |
+| `--animation-voice` | Same as `--animation-setup` plus optional ~1 GB local English voice models |
+| `--docucast-check` | Runs `zsh docucast/scripts/setup.sh check` to verify local tools |
+| `-h`, `--help` | Prints CLI usage and available flags |
+
+> **PATH tip:** If `ag-ig` or `ag-lemo` returns `command not found`, add `~/.local/bin` to your shell profile (`~/.bashrc` or `~/.zshrc`):
+> ```bash
+> export PATH="$HOME/.local/bin:$PATH"
+> ```
+
+### Step 3 — Custom Agent Folder (Optional)
+
+Default install targets `~/.claude/skills/`. Override `SKILLS_DIR` (and optionally `IG_DIR` for Instagram templates) for any other `SKILL.md`-compatible agent:
+
+```bash
+# Custom skills directory (Antigravity, Codex, Cursor, Windsurf, etc.)
+SKILLS_DIR="/path/to/your/agent/skills" bash install.sh
+
+# Optional: copy the Instagram voice profile template
+cp ~/antigravity-skills/instagram-skills/templates/voice.md ~/.claude/instagram/voice.md
+```
+
+### Step 4 — Verify &amp; Run Your First Prompt
+
+```bash
+# Confirm all 31 skill symlinks exist (no broken links)
+ls -1 ~/.claude/skills | wc -l
+find ~/.claude/skills -maxdepth 1 -xtype l
+
+# Test Rust CLIs (if installed with --rust)
+ag-lemo check
+ag-ig hookscore --hook "Stop calling Newton just the apple guy before you hear 1699."
+```
+
+Then trigger any suite directly in your agent chat:
 
 ```text
 "Make a 45-second film in the Watercolor Brush style about coffee"
@@ -310,6 +366,27 @@ bash install.sh --rust
 "/vox map explainer: why planes avoid Tibet"
 "/ig-reel write a Reel about AI agents in 2027"
 ```
+
+<details>
+<summary><strong>Update &amp; Uninstall</strong></summary>
+
+<br />
+
+**Update to the latest version:**
+```bash
+cd ~/antigravity-skills && git pull && bash install.sh
+# Add --rust if you also want to rebuild ag-ig and ag-lemo
+```
+
+**Uninstall cleanly (keeps unrelated skills untouched):**
+```bash
+# Remove only symlinks pointing into ~/antigravity-skills
+find ~/.claude/skills -maxdepth 1 -type l -lname "$HOME/antigravity-skills/*" -delete
+rm -f ~/.local/bin/ag-ig ~/.local/bin/ag-lemo
+rm -rf ~/antigravity-skills
+```
+
+</details>
 
 ---
 
