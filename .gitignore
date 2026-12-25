@@ -1,0 +1,25 @@
+# Dependencies & generated caches
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+
+# Rendered media / temporary outputs
+out/
+*.snaps/
+*.sheet.jpg
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

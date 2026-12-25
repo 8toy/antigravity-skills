@@ -1,0 +1,15 @@
+# Facts: Wright brothers, 30 s example (checked 14 Dec 2026 by web search; the museum and agency pages themselves were not all reachable)
+
+| # | line | what the sources say | source | primary / secondary | verdict |
+|---|---|---|---|---|---|
+| 1 | "two brothers ran a small bicycle shop in Dayton, Ohio" in the 1890s | The brothers established their first bicycle shop in 1892 and ran it at six Dayton locations through 1908; the Wright Cycle Co. name dates from 1893; they began building their own bikes in 1896. | The Henry Ford, "The Wright Brothers and the Bicycle Business" (thehenryford.org); NPS Dayton Aviation Heritage, Wright Cycle Company (nps.gov/daav) | secondary (museum / agency summaries) | OK |
+| 2 | "no money, no college degree" | Not confirmed: the searches returned nothing on their schooling or finances. | none found | none | UNVERIFIED. Before publishing, check NPS or Library of Congress biography pages, or soften to "no college degree" only. |
+| 3 | "everyone said that men would never fly" | Colour line, a paraphrase of widespread doubt. No source checked. | none | none | UNVERIFIED, a rhetorical line. A real film would quote a named doubter or say "many doubted". |
+| 4 | "built a wind tunnel out of a wooden box" | They built a small wind tunnel in the fall of 1901 to collect aerodynamic data; tests ran September to December 1901. The "wooden box" shape is from the museum replicas, not checked here. | NASA Glenn, "Wright brothers' wind tunnel" (grc.nasa.gov/WWW/K-12/airplane/wrights/tunnel.html) | secondary | OK for "built a wind tunnel in 1901"; "wooden box" UNVERIFIED |
+| 5 | "tested more than two hundred wing shapes" | Sources disagree: one NASA page says over 200 small wings, another says between one and two hundred models, another says about 30 were studied in detail. | NASA pages (grc.nasa.gov, nasa.gov/aeronautics/.../1901-wind-tunnel-tests) | secondary | DISPUTED. Safer wording: "about two hundred", or "hundreds of small wings" is too strong; use "many wing shapes". |
+| 6 | "On December seventeenth, nineteen oh three ... Kitty Hawk" | First flights of a heavier-than-air machine at Kitty Hawk, North Carolina, 17 Dec 1903. | NASA, "Wright brothers first flight"; Smithsonian NASM, "Wright brothers made history at Kitty Hawk" (airandspace.si.edu) | secondary | OK |
+| 7 | "a cold beach" | The FAA describes a cold, stormy day; APS News mentions a headwind of about 25 mph. | FAA blog "A Legacy of Greatness"; APS News | secondary | OK |
+| 8 | "Orville climbed on board" | Orville piloted the first flight of the day (Wilbur's later flight was 195 ft in 13 s). | EBSCO research starter; NPS "The First Flight" | secondary | OK |
+| 9 | "Twelve seconds. A hundred and twenty feet." | Lift-off at 10:35 a.m.; twelve-second flight of 120 feet (36 m). One ESA page says 39 m. | Smithsonian NASM (airandspace.si.edu) | secondary | OK (120 ft is the standard figure) |
+
+Lesson for real films: the two UNVERIFIED lines are exactly the ones a script writes from memory. Check them at a primary page or cut them.
