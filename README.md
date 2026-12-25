@@ -98,9 +98,19 @@ $ ag-lemo search "paper"
 **Every shot is built from separate depth layers under a moving camera — never a flat slideshow.** Painted background plate, transparent cut-outs, floating Polaroids, dust motes, kinetic captions, and code-synthesized SFX/music (`sfx.py`, `music.py`), rendered with Remotion.
 
 <p align="center">
-  <img src="docs/images/docucast-demo.gif" width="84%" alt="Animated Hindi UPI documentary preview cycling through Mumbai twilight skyline, bank cutout, 2016 QR scan, and IMF Singapore PayNow scene" />
-  <br /><sub>Real <code>9:59</code> Hindi UPI documentary built with <code>docucast</code> · <code>-14.0 LUFS</code> · zero stock video</sub>
+  <img src="docs/images/newton-demo.gif" width="88%" alt="Animated preview of 7:54 Isaac Newton documentary combining Kneller 1689 portrait, /dan-koe plague-year mind map, Lemo-Opuscar copperplate prism, cannonball orbit, and /graph inverse-square curve" />
+  <br /><sub>Real <strong><code>7:54</code></strong> English <strong>Isaac Newton</strong> documentary built with <strong>all 4 suites</strong> (<code>docucast</code> + <code>Lemo-Opuscar</code> + <code>animation-skills</code> + <code>instagram-skills</code>) · <code>-14.9 LUFS</code> · 15 public-domain Wikimedia plates · <code>ag-lemo srt</code></sub>
 </p>
+
+<details>
+<summary><strong>View 9-frame Isaac Newton storyboard &amp; <code>Lemo-Opuscar</code> prism frame</strong></summary>
+
+<br />
+
+![9-frame Isaac Newton documentary storyboard](docs/images/newton-showcase-grid.jpg)
+![Lemo-Opuscar copperplate engraving prism experiment](docs/images/showcase-newton.jpg)
+
+</details>
 
 ```bash
 zsh docucast/scripts/setup.sh check        # Verify prerequisites
