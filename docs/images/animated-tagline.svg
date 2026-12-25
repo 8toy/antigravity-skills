@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="antigravity-skills highlights">
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 20px;
+      font-weight: 700;
+      text-anchor: middle;
+      opacity: 0;
+      animation: cycle 12s infinite;
+    }
+    .l1 { fill: #38BDF8; animation-delay: 0s; }
+    .l2 { fill: #F59E0B; animation-delay: 3s; }
+    .l3 { fill: #A78BFA; animation-delay: 6s; }
+    .l4 { fill: #34D399; animation-delay: 9s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(8px); }
+      5%   { opacity: 1; transform: translateY(0px); }
+      21%  { opacity: 1; transform: translateY(0px); }
+      26%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+  </style>
+  <rect x="60" y="6" width="780" height="42" rx="21" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="450" y="34" class="line l1">30 AI Agent Skills · 1 Symlink Install · Zero Manual Editing</text>
+  <text x="450" y="34" class="line l2">ag-ig Rust CLI · 3.3 MB Binary · Up to 9.6x Faster</text>
+  <text x="450" y="34" class="line l3">16 Code-Animated Styles · /vox Maps · Three.js &amp; GSAP</text>
+  <text x="450" y="34" class="line l4">26 Hook Formulas · 154 Slop Terms · 6/6 Python Parity</text>
+</svg>

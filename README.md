@@ -6,9 +6,13 @@
 
 <br />
 
+<img src="docs/images/animated-tagline.svg" width="82%" alt="Cycling highlights: 30 AI Agent Skills, ag-ig Rust CLI 9.6x faster, 16 Code-Animated Styles, 26 Hook Formulas & 154 Slop Terms" />
+
 <p>
   <a href="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml"><img src="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="rust-cli/"><img src="https://img.shields.io/badge/CLI-Rust_1.100-F59E0B?style=flat&logo=rust&logoColor=white" alt="Rust CLI" /></a>
+  <a href="rust-cli/"><img src="https://img.shields.io/badge/binary-3.3_MB-EA580C?style=flat" alt="3.3 MB binary" /></a>
+  <a href="#benchmarks"><img src="https://img.shields.io/badge/speedup-9.6%C3%97-FBBF24?style=flat" alt="9.6x faster" /></a>
   <a href="#skill-catalog"><img src="https://img.shields.io/badge/skills-30-38BDF8?style=flat" alt="30 skills" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-10B981?style=flat" alt="MIT License" /></a>
   <a href="https://t.me/PythonBotz"><img src="https://img.shields.io/badge/channel-PythonBotz-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
@@ -26,36 +30,36 @@
 
 <p>
   <a href="#live-output"><strong>Live Output</strong></a> &nbsp;·&nbsp;
+  <a href="#stats"><strong>Stats</strong></a> &nbsp;·&nbsp;
   <a href="#which-skill-to-pick"><strong>Pick a Skill</strong></a> &nbsp;·&nbsp;
   <a href="#before--after"><strong>Before / After</strong></a> &nbsp;·&nbsp;
   <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;·&nbsp;
   <a href="#benchmarks"><strong>Benchmarks</strong></a> &nbsp;·&nbsp;
   <a href="#skill-catalog"><strong>30 Skills</strong></a> &nbsp;·&nbsp;
-  <a href="#faq"><strong>FAQ</strong></a> &nbsp;·&nbsp;
   <a href="#community"><strong>Community</strong></a>
 </p>
 
 </div>
 
----
+<p align="center"><img src="docs/images/animated-divider.svg" width="100%" alt="" /></p>
 
 ## Live Output
 
-Two real end-to-end productions built directly with the skills in this repo — zero manual timeline editing.
+Two real end-to-end productions built directly with the skills in this repo — both previews below are **live animated GIFs** pulled straight from the rendered MP4s.
 
 <table>
 <tr>
-<th align="center" width="32%">Animated Reel (<code>9:16</code> · <code>44.8s</code>)</th>
-<th align="center" width="68%">Layered Documentary (<code>16:9</code> · <code>9:59</code> Hindi)</th>
+<th align="center" width="34%">Animated Reel (<code>9:16</code> · <code>44.8s</code>)</th>
+<th align="center" width="66%">Layered Documentary (<code>16:9</code> · <code>9:59</code> Hindi)</th>
 </tr>
 <tr>
 <td align="center">
-  <img src="docs/images/showcase-demo.gif" width="260" alt="Animated demo cycling through hook, 3D Vox Europe paper map, torn paper-cut clipping, and hard off-switch scene" />
+  <img src="docs/images/showcase-demo.gif" width="248" alt="Animated demo cycling through hook, 3D Vox Europe paper map, torn paper-cut clipping, and hard off-switch scene" />
   <br /><sub><code>docucast</code> + <code>/vox</code> + <code>ig-reel</code> · <code>-14.0 LUFS</code></sub>
 </td>
 <td align="center">
-  <img src="docs/images/showcase-docucast.jpg" width="100%" alt="UPI Hindi documentary frame showing heritage bank plate, transparent cutout character, Hindi date badge, and floating polaroid" />
-  <br /><sub><code>docucast</code> painted plate + cutout + Polaroid + dust motes · <code>-14.0 LUFS</code></sub>
+  <img src="docs/images/docucast-demo.gif" width="100%" alt="Animated Hindi UPI documentary preview cycling through Mumbai skyline, bank cutout, 2016 QR scan, and IMF Singapore PayNow scene" />
+  <br /><sub><code>docucast</code> painted plates + cutouts + Polaroids + dust motes · <code>-14.0 LUFS</code></sub>
 </td>
 </tr>
 </table>
@@ -98,7 +102,27 @@ Two real end-to-end productions built directly with the skills in this repo — 
 
 </details>
 
----
+<p align="center"><img src="docs/images/animated-divider.svg" width="100%" alt="" /></p>
+
+## Stats
+
+<p align="center">
+  <img src="docs/images/repo-stats.png" width="100%" alt="Repository Stats Snapshot: 30 bundled skills, 3.3 MB Rust binary, 9.6x peak speedup, 2,559 lines of Rust, 154 slop terms" />
+</p>
+
+<div align="center">
+
+![Rust Modules](https://img.shields.io/badge/rust_modules-8_files-A78BFA?style=flat-square&logo=rust&logoColor=white)
+![Lines of Rust](https://img.shields.io/badge/rust_code-2%2C559_LOC-F59E0B?style=flat-square)
+![Unit Tests](https://img.shields.io/badge/cargo_test-5%2F5_passed-10B981?style=flat-square)
+![Parity](https://img.shields.io/badge/python_parity-6%2F6_exact-38BDF8?style=flat-square)
+![Hook Formulas](https://img.shields.io/badge/hook_formulas-26-F472B6?style=flat-square)
+![Slop Terms](https://img.shields.io/badge/slop_lexicon-154_terms-34D399?style=flat-square)
+![Invisible Chars](https://img.shields.io/badge/invisible_char_rules-18-60A5FA?style=flat-square)
+
+</div>
+
+<p align="center"><img src="docs/images/animated-divider.svg" width="100%" alt="" /></p>
 
 ## Which Skill to Pick
 
@@ -269,9 +293,16 @@ flowchart LR
 
 <sub>Measured on Linux x86_64 against the bundled stdlib Python 3 scripts on identical inputs.</sub>
 
----
+<p align="center"><img src="docs/images/animated-divider.svg" width="100%" alt="" /></p>
 
 ## `ag-ig` Rust CLI
+
+<p align="center">
+  <img src="docs/images/cli-demo.gif" width="94%" alt="Animated terminal recording of ag-ig hookscore evaluating a Reel hook in 7.8ms and returning 94.8 STRONG" />
+</p>
+
+<details>
+<summary><strong>Copy-paste raw output</strong> (<code>ag-ig hookscore</code>)</summary>
 
 ```text
 $ ag-ig hookscore --hook "Stop using AI like a 2024 chatbot before 2027 starts."
@@ -293,6 +324,8 @@ HOOK SCORE
 --------------------------------------------------------------
   HOOK SCORE    #######################.  94.8   STRONG
 ```
+
+</details>
 
 <details>
 <summary><strong>Caption linter sample output</strong> (<code>ag-ig caption</code>)</summary>
