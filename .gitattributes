@@ -1,9 +1,11 @@
 # Mark bundled upstream suites as vendored/non-detectable for GitHub Linguist
-# so the repository language bar reflects the repository's own Rust CLI and installer.
+# so the repository language bar reflects the repository's own Rust CLIs and installer.
 animation-skills/** linguist-vendored=true linguist-detectable=false
 docucast/** linguist-vendored=true linguist-detectable=false
 instagram-skills/** linguist-vendored=true linguist-detectable=false
+lemo-opuscar/** linguist-vendored=true linguist-detectable=false
 docs/** linguist-documentation=true linguist-detectable=false
 LICENSES/** linguist-documentation=true linguist-detectable=false
-rust-cli/src/*.rs linguist-detectable=true
+rust-cli/src/**/*.rs linguist-detectable=true
+rust-cli/src/lemo/styles_index.json linguist-detectable=false
 install.sh linguist-detectable=true

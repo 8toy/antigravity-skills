@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="antigravity-skills highlights">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 54" width="940" height="54" role="img" aria-label="antigravity-skills highlights">
   <style>
     .line {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -10,7 +10,7 @@
     }
     .l1 { fill: #38BDF8; animation-delay: 0s; }
     .l2 { fill: #F59E0B; animation-delay: 3s; }
-    .l3 { fill: #A78BFA; animation-delay: 6s; }
+    .l3 { fill: #D4B064; animation-delay: 6s; }
     .l4 { fill: #34D399; animation-delay: 9s; }
     @keyframes cycle {
       0%   { opacity: 0; transform: translateY(8px); }
@@ -20,9 +20,9 @@
       100% { opacity: 0; transform: translateY(-8px); }
     }
   </style>
-  <rect x="60" y="6" width="780" height="42" rx="21" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
-  <text x="450" y="34" class="line l1">30 AI Agent Skills · 1 Symlink Install · Zero Manual Editing</text>
-  <text x="450" y="34" class="line l2">ag-ig Rust CLI · 3.3 MB Binary · Up to 9.6x Faster</text>
-  <text x="450" y="34" class="line l3">16 Code-Animated Styles · /vox Maps · Three.js &amp; GSAP</text>
-  <text x="450" y="34" class="line l4">26 Hook Formulas · 154 Slop Terms · 6/6 Python Parity</text>
+  <rect x="40" y="6" width="860" height="42" rx="21" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="470" y="34" class="line l1">31 AI Agent Skills · 4 Suites · 1 Symlink Install</text>
+  <text x="470" y="34" class="line l2">2 Rust CLIs · ag-ig (3.3 MB) + ag-lemo (1.1 MB)</text>
+  <text x="470" y="34" class="line l3">100 Lemo-Opuscar Film Styles · Pure Code, Zero Video API</text>
+  <text x="470" y="34" class="line l4">Up to 13.7x Faster in Rust · 9/9 Unit Tests Passing</text>
 </svg>
