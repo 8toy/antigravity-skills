@@ -8,12 +8,14 @@ IG_DIR="${IG_DIR:-$HOME/.claude/instagram}"
 WITH_ANIM_SETUP=0
 WITH_ANIM_VOICE=0
 WITH_DOCUCAST_CHECK=0
+WITH_RUST=0
 
 for arg in "$@"; do
   case "$arg" in
     --animation-setup) WITH_ANIM_SETUP=1 ;;
     --animation-voice) WITH_ANIM_SETUP=1; WITH_ANIM_VOICE=1 ;;
     --docucast-check)  WITH_DOCUCAST_CHECK=1 ;;
+    --rust)            WITH_RUST=1 ;;
     -h|--help)
       cat <<'EOF'
 Usage: bash install.sh [options]
@@ -25,6 +27,7 @@ Options:
   --animation-setup   Install animation-skills kit deps (three.js, Playwright Chromium, GSAP)
   --animation-voice   Same as --animation-setup plus optional ~1 GB local English voice models
   --docucast-check    Run docucast/scripts/setup.sh check to verify local tools
+  --rust              Build rust-cli (ag-ig) release binary and link to ~/.local/bin/ag-ig
   -h, --help          Show this help
 EOF
       exit 0
@@ -72,6 +75,15 @@ if [ "$WITH_DOCUCAST_CHECK" -eq 1 ]; then
   echo ""
   echo "==> Checking docucast prerequisites..."
   zsh "$ROOT/docucast/scripts/setup.sh" check || true
+fi
+
+if [ "$WITH_RUST" -eq 1 ]; then
+  echo ""
+  echo "==> Building Rust CLI (ag-ig)..."
+  cargo build --release --manifest-path "$ROOT/rust-cli/Cargo.toml"
+  mkdir -p "$HOME/.local/bin"
+  ln -sfn "$ROOT/rust-cli/target/release/ag-ig" "$HOME/.local/bin/ag-ig"
+  echo "linked $HOME/.local/bin/ag-ig"
 fi
 
 echo ""
