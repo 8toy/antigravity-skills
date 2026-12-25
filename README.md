@@ -98,17 +98,17 @@ $ ag-lemo search "paper"
 **Every shot is built from separate depth layers under a moving camera — never a flat slideshow.** Painted background plate, transparent cut-outs, floating Polaroids, dust motes, kinetic captions, and code-synthesized SFX/music (`sfx.py`, `music.py`), rendered with Remotion.
 
 <p align="center">
-  <img src="docs/images/newton-demo.gif" width="88%" alt="Animated preview of 7:54 Isaac Newton documentary combining Kneller 1689 portrait, /dan-koe plague-year mind map, Lemo-Opuscar copperplate prism, cannonball orbit, and /graph inverse-square curve" />
-  <br /><sub>Real <strong><code>7:54</code></strong> English <strong>Isaac Newton</strong> documentary built with <strong>all 4 suites</strong> (<code>docucast</code> + <code>Lemo-Opuscar</code> + <code>animation-skills</code> + <code>instagram-skills</code>) · <code>-14.9 LUFS</code> · 15 public-domain Wikimedia plates · <code>ag-lemo srt</code></sub>
+  <img src="docs/images/newton-demo.gif" width="88%" alt="Animated V2 preview of 7:54 Isaac Newton documentary: AI apple orchard, /vox England paper map, torn paper-cut evidence, AI prism rainbow beam, Lemo-Opuscar cannonball orbit, and Royal Mint crisis" />
+  <br /><sub>Real <strong><code>7:54</code></strong> <strong>Isaac Newton V2</strong> documentary (<strong>54 cuts</strong>) combining <strong>all 4 suites</strong> · <strong>12 AI plates</strong> · <strong>17 Wikimedia sources</strong> · <strong>6 Vox paper-cuts</strong> · <strong>8 code animations</strong> · <code>-14.9 LUFS</code></sub>
 </p>
 
 <details>
-<summary><strong>View 9-frame Isaac Newton storyboard &amp; <code>Lemo-Opuscar</code> prism frame</strong></summary>
+<summary><strong>View 12-frame V2 Isaac Newton storyboard &amp; AI prism frame</strong></summary>
 
 <br />
 
-![9-frame Isaac Newton documentary storyboard](docs/images/newton-showcase-grid.jpg)
-![Lemo-Opuscar copperplate engraving prism experiment](docs/images/showcase-newton.jpg)
+![12-frame V2 Isaac Newton documentary storyboard](docs/images/newton-showcase-grid.jpg)
+![AI-illustrated Newton prism light-beam chamber](docs/images/showcase-newton.jpg)
 
 </details>
 
