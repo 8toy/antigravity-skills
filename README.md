@@ -16,6 +16,7 @@
 </p>
 
 <p>
+  <a href="https://8toy.github.io/antigravity-skills/"><img src="https://img.shields.io/badge/Live_Docs-GitHub_Pages-B83B1D?style=for-the-badge" alt="Live GitHub Pages" /></a>
   <a href="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml"><img src="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="#stats--benchmarks"><img src="https://img.shields.io/badge/Skills-42_(5_Suites)-38BDF8?style=for-the-badge" alt="42 Skills" /></a>
   <a href="#stats--benchmarks"><img src="https://img.shields.io/badge/Rust_CLIs-ag--ig_%2B_ag--yt_%2B_ag--lemo-EF4444?style=for-the-badge&logo=rust&logoColor=white" alt="3 Rust CLIs" /></a>
@@ -29,6 +30,7 @@
 </p>
 
 <p>
+  <a href="https://8toy.github.io/antigravity-skills/"><strong>🌐 Docs Site</strong></a> &nbsp;·&nbsp;
   <a href="#-youtube-skills"><strong>YouTube</strong></a> &nbsp;·&nbsp;
   <a href="#-lemo-opuscar"><strong>Lemo-Opuscar</strong></a> &nbsp;·&nbsp;
   <a href="#-docucast"><strong>docucast</strong></a> &nbsp;·&nbsp;
