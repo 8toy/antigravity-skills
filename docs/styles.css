@@ -1780,3 +1780,319 @@ h1 em {
     grid-template-columns: 1fr;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Performance, Cross-Device Safe Areas & Navigation Controls
+   -------------------------------------------------------------------------- */
+html, body {
+  overflow-x: clip;
+}
+
+section[id] {
+  scroll-margin-top: 74px;
+}
+
+/* Defer offscreen paint for faster initial open on mobile & low-end devices */
+.perf-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+/* Specimen Play/Still toggle button */
+.gif-toggle {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.12s ease, color 0.12s ease;
+}
+
+.gif-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Inline Prev/Next section stepper links */
+.sec-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--rule);
+}
+
+.sec-pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+}
+
+.sec-pager a:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+  background: var(--surface-elev);
+}
+
+.sec-pager a.next {
+  margin-left: auto;
+  color: var(--ink);
+  border-color: var(--rule-strong);
+}
+
+.sec-pager a.next:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Credits horizontal scroll safety wrapper */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.flow-swipe-hint {
+  display: none;
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+
+/* Desktop Floating Prev / Next / Top Navigation Dock */
+.nav-dock {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 220;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface-elev);
+  border-radius: 3px;
+  box-shadow: 0 4px 16px rgba(23, 22, 20, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+[data-theme="ink"] .nav-dock {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.nav-dock.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.dock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0 11px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.dock-btn + .dock-btn {
+  border-left: 1px solid var(--rule);
+}
+
+.dock-btn:hover:not(:disabled) {
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.dock-btn:disabled {
+  color: var(--ink-muted);
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Mobile Fixed Bottom Quick-Navigation Bar (< 860px) */
+.mobile-nav {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+
+  .nav-dock {
+    display: none;
+  }
+
+  .mobile-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 240;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    background: var(--bg);
+    border-top: 1px solid var(--rule-strong);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+
+  .mnav-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 44px;
+    padding: 2px 2px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.01em;
+    border-radius: 2px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .mnav-btn .ico {
+    font-size: 13px;
+    line-height: 1;
+    color: var(--ink-muted);
+  }
+
+  .mnav-btn.active {
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .mnav-btn.active .ico {
+    color: var(--accent);
+  }
+
+  .flow-swipe-hint {
+    display: block;
+  }
+
+  /* Smooth single-row horizontal swipe strips on phones/tablets */
+  .flow-tabs,
+  .filter-strip,
+  .seg-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .flow-tabs::-webkit-scrollbar,
+  .filter-strip::-webkit-scrollbar,
+  .seg-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .flow-tab,
+  .filter-chip {
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+
+  .tab-btn,
+  .btn,
+  .copy-mini,
+  .copy-cmd-btn {
+    min-height: 36px;
+  }
+
+  .icon-btn {
+    min-height: 36px;
+  }
+
+  .flow-board {
+    padding: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand-ver {
+    display: none;
+  }
+
+  .masthead-inner {
+    height: 54px;
+    gap: 10px;
+  }
+
+  section[id] {
+    scroll-margin-top: 64px;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 0 10px;
+    font-size: 12.5px;
+  }
+
+  .specimen-meta {
+    flex-wrap: wrap;
+  }
+
+  .sec-pager {
+    flex-wrap: wrap;
+  }
+
+  .sec-pager a {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+
+  .credits-table {
+    min-width: 540px;
+  }
+
+  .quick-cmd code {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

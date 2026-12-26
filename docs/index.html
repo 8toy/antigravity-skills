@@ -2,7 +2,8 @@
 <html lang="en" data-theme="paper">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" id="meta-theme-color" content="#f4efe6" />
   <title>antigravity-skills — 42 Creator Agent Skills &amp; 3 Rust CLIs</title>
   <meta name="description" content="One symlink install for 42 AI agent skills across 5 creative suites (YouTube, Lemo-Opuscar, docucast, 16 code animations, Instagram) plus 3 standalone Rust CLIs (ag-ig, ag-yt, ag-lemo)." />
   <meta property="og:title" content="antigravity-skills — 42 Creator Agent Skills &amp; 3 Rust CLIs" />
@@ -11,10 +12,11 @@
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23171614'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-style='italic' fill='%23f4efe6' text-anchor='middle'%3Ea%3C/text%3E%3Ccircle cx='25' cy='9' r='2.5' fill='%23b83b1d'/%3E%3C/svg%3E" />
+  <link rel="preload" as="image" href="images/panama-yt-poster.jpg" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -69,11 +71,11 @@
 
           <figure class="specimen">
             <div class="specimen-frame" data-lightbox="images/panama-yt-demo.gif" data-caption="Panama Papers (2015–2026) · 16:9 YouTube documentary · 52 cuts · Natural Earth 50m map · analog paper-cuts · -14.5 LUFS">
-              <img src="images/panama-yt-demo.gif" alt="Animated preview of the Panama Papers Split Verdict of 2026 documentary showing skyline hook, analog John Doe paper-cut, real Natural Earth map, and 2026 verdict split" />
+              <img id="hero-media" src="images/panama-yt-poster.jpg" data-gif="images/panama-yt-demo.gif" data-poster="images/panama-yt-poster.jpg" width="960" height="540" fetchpriority="high" decoding="async" alt="Panama Papers Split Verdict of 2026 documentary opening frame showing Panama City skyline" />
             </div>
             <figcaption class="specimen-meta">
               <span><strong>FIG. 01</strong> &nbsp;Panama Papers YouTube Doc</span>
-              <span>16:9 · 04:18 · 52 cuts</span>
+              <span>16:9 · 04:18 · <button class="gif-toggle" id="hero-gif-toggle" type="button" aria-label="Play or pause animated GIF preview">Play GIF</button></span>
             </figcaption>
           </figure>
         </div>
@@ -160,6 +162,10 @@
             <span class="ledger-arrow">→</span>
           </button>
         </div>
+        <div class="sec-pager">
+          <a href="#top">↑ Top</a>
+          <a class="next" href="#flowcharts">Next: § 02 Flowcharts →</a>
+        </div>
       </div>
     </section>
 
@@ -185,8 +191,14 @@
           <span class="flow-hint">Click any node to inspect · <span style="color:var(--accent)">red outline</span> = Rust CLI helper</span>
         </div>
 
+        <p class="flow-swipe-hint">← Swipe diagram horizontally to inspect all stages →</p>
         <div class="flow-board" id="flow-board" aria-live="polite"></div>
         <div class="flow-inspector" id="flow-inspector"></div>
+
+        <div class="sec-pager">
+          <a href="#suites">← § 01 Suites</a>
+          <a class="next" href="#catalog">Next: § 03 Catalog →</a>
+        </div>
       </div>
     </section>
 
@@ -235,11 +247,16 @@
           <div class="catalog-count" id="styles-count">Loading film styles…</div>
           <div class="styles-grid" id="styles-grid"></div>
         </div>
+
+        <div class="sec-pager">
+          <a href="#flowcharts">← § 02 Flowcharts</a>
+          <a class="next" href="#showreel">Next: § 04 Showreel →</a>
+        </div>
       </div>
     </section>
 
-    <!-- § 03 Showreel -->
-    <section class="section" id="showreel">
+    <!-- § 04 Showreel -->
+    <section class="section perf-defer" id="showreel">
       <div class="wrap">
         <div class="section-head">
           <div class="section-index">§ 04 — Showreel</div>
@@ -252,7 +269,7 @@
         <div class="gallery-feature">
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/panama-papercuts.jpg" data-caption="Four analog scanned-style paper-cut clippings from the Panama Papers documentary: John Doe ($0 paid), Global Fallout, 2026 $83M Bank Fines, and 28 Acquitted.">
-              <img src="images/panama-papercuts.jpg" alt="2x2 grid of analog paper-cut evidence clippings for the Panama Papers documentary" loading="lazy" />
+              <img src="images/panama-papercuts.jpg" width="1280" height="720" alt="2x2 grid of analog paper-cut evidence clippings for the Panama Papers documentary" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>Analog scanned-style newsprint clippings</span>
@@ -262,7 +279,7 @@
 
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/panama-yt-thumb.jpg" data-caption="YouTube thumbnail paired with 'The Panama Papers Split Verdict of 2026' — scored 100/100 mobile-safe by ag-yt title with zero duplicate words.">
-              <img src="images/panama-yt-thumb.jpg" alt="Split YouTube thumbnail reading 28 FREE. vs $83M. IN 91 DAYS" loading="lazy" />
+              <img src="images/panama-yt-thumb.jpg" width="960" height="540" alt="Split YouTube thumbnail reading 28 FREE. vs $83M. IN 91 DAYS" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>Thumbnail paired for zero word overlap (100/100)</span>
@@ -274,7 +291,7 @@
         <div class="gallery-row">
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/newton-demo.gif" data-caption="Isaac Newton V2 (7:54 · 54 cuts) blending 12 AI plates, 17 Wikimedia archival photos, 6 Vox paper-cuts, and 8 pure-code animations (-14.9 LUFS).">
-              <img src="images/newton-demo.gif" alt="Animated preview of the 7:54 Isaac Newton documentary" loading="lazy" />
+              <img src="images/newton-demo.gif" width="480" height="270" alt="Animated preview of the 7:54 Isaac Newton documentary" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>Isaac Newton V2 documentary (7:54)</span>
@@ -284,7 +301,7 @@
 
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/newton-showcase-grid.jpg" data-caption="12-frame storyboard from Isaac Newton V2 verifying scene variety, archival source credit, /vox map, and prism chamber.">
-              <img src="images/newton-showcase-grid.jpg" alt="12-frame Isaac Newton V2 documentary storyboard contact sheet" loading="lazy" />
+              <img src="images/newton-showcase-grid.jpg" width="1920" height="810" alt="12-frame Isaac Newton V2 documentary storyboard contact sheet" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>12-frame Newton storyboard contact sheet</span>
@@ -294,7 +311,7 @@
 
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/style-vox-eu-map.jpg" data-caption="3D relief Europe paper map built with the /vox animation skill — yarn lines, push-pins, and highlighter sweep.">
-              <img src="images/style-vox-eu-map.jpg" alt="3D Europe relief paper map with red yarn and yellow highlighter" loading="lazy" />
+              <img src="images/style-vox-eu-map.jpg" width="720" height="1280" alt="3D Europe relief paper map with red yarn and yellow highlighter" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>3D relief paper map (<code>/vox</code>)</span>
@@ -306,7 +323,7 @@
         <div class="gallery-reels">
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/panama-reel-demo.gif" data-caption="Companion 9:16 Panama Papers Reel (50.8s · 22 cuts · -14.1 LUFS · 0 caption overlaps) generated from the same /yt-script research.">
-              <img src="images/panama-reel-demo.gif" alt="Animated 9:16 Panama Papers vertical Reel preview" loading="lazy" />
+              <img src="images/panama-reel-demo.gif" width="260" height="462" alt="Animated 9:16 Panama Papers vertical Reel preview" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>Panama Papers Reel (50.8s)</span>
@@ -316,7 +333,7 @@
 
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/showcase-demo.gif" data-caption="AI Agents 2027 vertical Reel (44.8s) mixing 3D Vox Europe map, torn paper-cut evidence, and hard off-switch scene.">
-              <img src="images/showcase-demo.gif" alt="Animated 9:16 AI Agents 2027 Reel preview" loading="lazy" />
+              <img src="images/showcase-demo.gif" width="260" height="462" alt="Animated 9:16 AI Agents 2027 Reel preview" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>AI Agents 2027 Reel (44.8s)</span>
@@ -326,7 +343,7 @@
 
           <figure class="plate">
             <div class="plate-media" data-lightbox="images/cli-demo.gif" data-caption="Real terminal session running ag-ig hookscore in 7.8ms and returning 94.8 STRONG with zero Python startup overhead.">
-              <img src="images/cli-demo.gif" alt="Animated terminal recording of ag-ig hookscore returning 94.8 STRONG in 7.8ms" loading="lazy" />
+              <img src="images/cli-demo.gif" width="960" height="430" alt="Animated terminal recording of ag-ig hookscore returning 94.8 STRONG in 7.8ms" loading="lazy" decoding="async" />
             </div>
             <figcaption>
               <span>Offline scoring in 7.8 ms (<code>ag-ig</code>)</span>
@@ -334,11 +351,16 @@
             </figcaption>
           </figure>
         </div>
+
+        <div class="sec-pager">
+          <a href="#catalog">← § 03 Catalog</a>
+          <a class="next" href="#rust">Next: § 05 Rust CLIs →</a>
+        </div>
       </div>
     </section>
 
-    <!-- § 04 Rust CLIs & Benchmarks -->
-    <section class="section" id="rust">
+    <!-- § 05 Rust CLIs & Benchmarks -->
+    <section class="section perf-defer" id="rust">
       <div class="wrap">
         <div class="section-head">
           <div class="section-index">§ 05 — Rust CLIs</div>
@@ -381,11 +403,16 @@
             </div>
           </div>
         </div>
+
+        <div class="sec-pager">
+          <a href="#showreel">← § 04 Showreel</a>
+          <a class="next" href="#install">Next: § 06 Install →</a>
+        </div>
       </div>
     </section>
 
-    <!-- § 05 Install Manual -->
-    <section class="section" id="install">
+    <!-- § 06 Install Manual -->
+    <section class="section perf-defer" id="install">
       <div class="wrap">
         <div class="section-head">
           <div class="section-index">§ 06 — Install</div>
@@ -461,11 +488,16 @@ rm -f ~/.local/bin/ag-ig ~/.local/bin/ag-yt ~/.local/bin/ag-lemo
 rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-copy-target="#maint-cmd">Copy</button></pre>
           </article>
         </div>
+
+        <div class="sec-pager">
+          <a href="#rust">← § 05 Rust CLIs</a>
+          <a class="next" href="#faq">Next: § 07 Notes →</a>
+        </div>
       </div>
     </section>
 
-    <!-- § 06 FAQ & Layout -->
-    <section class="section" id="faq">
+    <!-- § 07 FAQ & Layout -->
+    <section class="section perf-defer" id="faq">
       <div class="wrap">
         <div class="section-head">
           <div class="section-index">§ 07 — Notes</div>
@@ -505,11 +537,16 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
             </div>
           </details>
         </div>
+
+        <div class="sec-pager">
+          <a href="#install">← § 06 Install</a>
+          <a class="next" href="#credits">Next: § 08 Credits →</a>
+        </div>
       </div>
     </section>
 
-    <!-- § 07 Credits & Licenses -->
-    <section class="section" id="credits" style="border-bottom:1px solid var(--rule-strong)">
+    <!-- § 08 Credits & Licenses -->
+    <section class="section perf-defer" id="credits" style="border-bottom:1px solid var(--rule-strong)">
       <div class="wrap">
         <div class="section-head">
           <div class="section-index">§ 08 — Credits</div>
@@ -519,6 +556,7 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
           </div>
         </div>
 
+        <div class="table-scroll">
         <table class="credits-table">
           <thead>
             <tr>
@@ -564,6 +602,7 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
             </tr>
           </tbody>
         </table>
+        </div>
       </div>
     </section>
   </main>
@@ -581,6 +620,23 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
     </div>
   </footer>
 
+  <!-- Desktop Floating Section Navigation Dock -->
+  <nav class="nav-dock" id="nav-dock" aria-label="Section navigation controls">
+    <button class="dock-btn" id="dock-prev" type="button" aria-label="Previous section" title="Previous section">‹ Prev</button>
+    <button class="dock-btn" id="dock-next" type="button" aria-label="Next section" title="Next section">Next ›</button>
+    <button class="dock-btn" id="dock-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+  </nav>
+
+  <!-- Mobile Bottom Quick-Navigation Bar -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile quick navigation">
+    <a class="mnav-btn" href="#suites" data-mnav="#suites"><span class="ico">§</span><span>Suites</span></a>
+    <a class="mnav-btn" href="#flowcharts" data-mnav="#flowcharts"><span class="ico">⇄</span><span>Flows</span></a>
+    <a class="mnav-btn" href="#catalog" data-mnav="#catalog"><span class="ico">≡</span><span>Catalog</span></a>
+    <a class="mnav-btn" href="#showreel" data-mnav="#showreel"><span class="ico">◫</span><span>Demo</span></a>
+    <a class="mnav-btn" href="#install" data-mnav="#install"><span class="ico">↓</span><span>Install</span></a>
+    <button class="mnav-btn" id="mnav-top" type="button" aria-label="Back to top"><span class="ico">↑</span><span>Top</span></button>
+  </nav>
+
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size preview">
     <button class="lightbox-close" id="lightbox-close" type="button">Close (Esc)</button>
@@ -593,6 +649,6 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

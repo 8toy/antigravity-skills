@@ -6,12 +6,17 @@
      ------------------------------------------------------------------------ */
   const root = document.documentElement;
   const themeBtn = document.getElementById("theme-toggle");
+  const metaTheme = document.getElementById("meta-theme-color");
   const savedTheme = localStorage.getItem("ag_theme");
   if (savedTheme === "ink" || savedTheme === "paper") {
     root.dataset.theme = savedTheme;
+  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    root.dataset.theme = "ink";
   }
   const syncThemeLabel = () => {
-    themeBtn.textContent = root.dataset.theme === "ink" ? "Paper" : "Ink";
+    const isInk = root.dataset.theme === "ink";
+    themeBtn.textContent = isInk ? "Paper" : "Ink";
+    if (metaTheme) metaTheme.setAttribute("content", isInk ? "#131210" : "#f4efe6");
   };
   syncThemeLabel();
   themeBtn.addEventListener("click", () => {
@@ -1172,22 +1177,90 @@ cp ~/antigravity-skills/youtube-skills/templates/voice.md ~/.claude/youtube/voic
   });
 
   /* ------------------------------------------------------------------------
-     Active nav indicator on scroll
+     Fast Hero Media — Poster First, Optional/Idle Animated GIF Upgrade
+     ------------------------------------------------------------------------ */
+  const heroMedia = document.getElementById("hero-media");
+  const gifToggle = document.getElementById("hero-gif-toggle");
+  if (heroMedia && gifToggle) {
+    let playingGif = false;
+    const setHeroMode = (useGif) => {
+      playingGif = useGif;
+      heroMedia.src = useGif ? heroMedia.dataset.gif : heroMedia.dataset.poster;
+      gifToggle.textContent = useGif ? "Still frame" : "Play GIF";
+    };
+    gifToggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setHeroMode(!playingGif);
+    });
+    // Auto-upgrade to animated GIF only after initial paint on fast non-data-saver connections
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const slowConn = conn && (conn.saveData || ["slow-2g", "2g"].includes(conn.effectiveType));
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!slowConn && !reduced) {
+      window.addEventListener("load", () => {
+        const upgrade = () => {
+          if (playingGif) return;
+          const pre = new Image();
+          pre.onload = () => setHeroMode(true);
+          pre.src = heroMedia.dataset.gif;
+        };
+        if ("requestIdleCallback" in window) {
+          requestIdleCallback(upgrade, { timeout: 2500 });
+        } else {
+          setTimeout(upgrade, 1200);
+        }
+      }, { once: true });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     Active Nav Sync, Desktop Floating Dock & Mobile Bottom Bar
      ------------------------------------------------------------------------ */
   const navLinks = Array.from(siteNav.querySelectorAll("a[href^='#']"));
-  if ("IntersectionObserver" in window && navLinks.length) {
-    const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  const mnavLinks = Array.from(document.querySelectorAll("[data-mnav]"));
+  const allSections = Array.from(document.querySelectorAll("main section[id]"));
+  const navDock = document.getElementById("nav-dock");
+  const dockPrev = document.getElementById("dock-prev");
+  const dockNext = document.getElementById("dock-next");
+  const dockTop = document.getElementById("dock-top");
+  const mnavTop = document.getElementById("mnav-top");
+  let currentIdx = 0;
+
+  const syncDockButtons = () => {
+    if (!navDock) return;
+    navDock.classList.toggle("visible", window.scrollY > 280);
+    if (dockPrev) dockPrev.disabled = currentIdx <= 0;
+    if (dockNext) dockNext.disabled = currentIdx >= allSections.length - 1;
+  };
+
+  const setActiveSection = (id) => {
+    const hash = "#" + id;
+    navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === hash));
+    mnavLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("data-mnav") === hash));
+    const idx = allSections.findIndex((s) => s.id === id);
+    if (idx !== -1) currentIdx = idx;
+    syncDockButtons();
+  };
+
+  if ("IntersectionObserver" in window && allSections.length) {
     const navIo = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = "#" + entry.target.id;
-            navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === id));
-          }
+          if (entry.isIntersecting) setActiveSection(entry.target.id);
         });
       },
-      { rootMargin: "-35% 0px -55% 0px" }
+      { rootMargin: "-30% 0px -60% 0px" }
     );
-    sections.forEach((s) => navIo.observe(s));
+    allSections.forEach((s) => navIo.observe(s));
   }
+
+  window.addEventListener("scroll", syncDockButtons, { passive: true });
+  syncDockButtons();
+
+  const jumpTo = (el) => el && el.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (dockPrev) dockPrev.addEventListener("click", () => jumpTo(allSections[Math.max(0, currentIdx - 1)]));
+  if (dockNext) dockNext.addEventListener("click", () => jumpTo(allSections[Math.min(allSections.length - 1, currentIdx + 1)]));
+  if (dockTop) dockTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  if (mnavTop) mnavTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 })();
+
