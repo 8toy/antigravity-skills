@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 176" width="1120" height="176" role="img" aria-label="Creator pipeline powered by antigravity-skills">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="28%" stop-color="#F59E0B"/>
+      <stop offset="56%" stop-color="#A78BFA"/>
+      <stop offset="80%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+      .title  { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 800; fill: #F8FAFC; }
+      .sub    { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #94A3B8; }
+      .head   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; fill: #CBD5E1; letter-spacing: 1.2px; }
+      .pulse  { animation: pulse 2.8s ease-in-out infinite; }
+      .flow   { stroke-dasharray: 8 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -16; } }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50%      { opacity: 1; }
+      }
+      .p1 { animation-delay: 0s; }
+      .p2 { animation-delay: 0.45s; }
+      .p3 { animation-delay: 0.9s; }
+      .p4 { animation-delay: 1.35s; }
+      .p5 { animation-delay: 1.8s; }
+      .p6 { animation-delay: 2.25s; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1118" height="174" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="1" y="1" width="1118" height="4" rx="2" fill="url(#topBar)"/>
+
+  <text x="28" y="30" class="head">ONE PROMPT  →  FULL MULTI-PLATFORM PRODUCTION PIPELINE</text>
+  <circle cx="1038" cy="26" r="4" fill="#10B981" class="pulse"/>
+  <text x="1050" y="30" class="kicker" fill="#34D399">LIVE</text>
+
+  <!-- Animated connecting tracks -->
+  <line x1="184" y1="98" x2="206" y2="98" stroke="#F59E0B" stroke-width="2.5" class="flow"/>
+  <line x1="364" y1="98" x2="386" y2="98" stroke="#38BDF8" stroke-width="2.5" class="flow"/>
+  <line x1="544" y1="98" x2="566" y2="98" stroke="#A78BFA" stroke-width="2.5" class="flow"/>
+  <line x1="724" y1="98" x2="746" y2="98" stroke="#EF4444" stroke-width="2.5" class="flow"/>
+  <line x1="904" y1="98" x2="926" y2="98" stroke="#10B981" stroke-width="2.5" class="flow"/>
+
+  <!-- Traveling glowing packet dot -->
+  <circle r="5" fill="#FBBF24" filter="url(#softGlow)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 30 98 L 1090 98"/>
+    <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.05;0.5;0.95;1" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Step 1: Script & Hooks -->
+  <g transform="translate(26,52)">
+    <rect width="158" height="92" rx="10" fill="#0B1325" stroke="#EF4444" stroke-width="1.5"/>
+    <rect width="158" height="92" rx="10" fill="none" stroke="#EF4444" stroke-width="2.5" class="pulse p1" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#F87171">01 · SCRIPT</text>
+    <text x="14" y="48" class="title">Hooks &amp; Beats</text>
+    <text x="14" y="67" class="sub">ag-yt · ag-ig</text>
+    <text x="14" y="81" class="sub">47 hook formulas</text>
+  </g>
+
+  <!-- Step 2: Real Assets & Maps -->
+  <g transform="translate(206,52)">
+    <rect width="158" height="92" rx="10" fill="#0B1325" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect width="158" height="92" rx="10" fill="none" stroke="#F59E0B" stroke-width="2.5" class="pulse p2" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#FBBF24">02 · EVIDENCE</text>
+    <text x="14" y="48" class="title">Real Geo + Docs</text>
+    <text x="14" y="67" class="sub">Natural Earth 50m</text>
+    <text x="14" y="81" class="sub">Wikimedia archive</text>
+  </g>
+
+  <!-- Step 3: Analog Paper-Cuts -->
+  <g transform="translate(386,52)">
+    <rect width="158" height="92" rx="10" fill="#0B1325" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect width="158" height="92" rx="10" fill="none" stroke="#38BDF8" stroke-width="2.5" class="pulse p3" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#38BDF8">03 · COLLAGE</text>
+    <text x="14" y="48" class="title">Paper-Cuts</text>
+    <text x="14" y="67" class="sub">Torn newsprint</text>
+    <text x="14" y="81" class="sub">100 film styles</text>
+  </g>
+
+  <!-- Step 4: Expressive Voice & Score -->
+  <g transform="translate(566,52)">
+    <rect width="158" height="92" rx="10" fill="#0B1325" stroke="#A78BFA" stroke-width="1.5"/>
+    <rect width="158" height="92" rx="10" fill="none" stroke="#A78BFA" stroke-width="2.5" class="pulse p4" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#C4B5FD">04 · AUDIO</text>
+    <text x="14" y="48" class="title">Human Voice</text>
+    <text x="14" y="67" class="sub">Emotion profiles</text>
+    <text x="14" y="81" class="sub">-14.5 LUFS score</text>
+  </g>
+
+  <!-- Step 5: Code Render & QA -->
+  <g transform="translate(746,52)">
+    <rect width="158" height="92" rx="10" fill="#0B1325" stroke="#EC4899" stroke-width="1.5"/>
+    <rect width="158" height="92" rx="10" fill="none" stroke="#EC4899" stroke-width="2.5" class="pulse p5" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#F472B6">05 · RENDER</text>
+    <text x="14" y="48" class="title">Remotion + QA</text>
+    <text x="14" y="67" class="sub">ffmpeg · Three.js</text>
+    <text x="14" y="81" class="sub">0 overlaps · SRT</text>
+  </g>
+
+  <!-- Step 6: Ship Multi-Format -->
+  <g transform="translate(926,52)">
+    <rect width="168" height="92" rx="10" fill="#0B1325" stroke="#10B981" stroke-width="1.5"/>
+    <rect width="168" height="92" rx="10" fill="none" stroke="#10B981" stroke-width="2.5" class="pulse p6" opacity="0.5"/>
+    <text x="14" y="24" class="kicker" fill="#34D399">06 · PUBLISH</text>
+    <text x="14" y="48" class="title">16:9 + 9:16 Pack</text>
+    <text x="14" y="67" class="sub">YT title 100/100</text>
+    <text x="14" y="81" class="sub">IG caption READY</text>
+  </g>
+
+  <text x="560" y="162" text-anchor="middle" class="sub">42 SKILL.md workflows  ·  3 standalone Rust CLIs (up to 13.7× faster)  ·  Zero video-generation API fees</text>
+</svg>

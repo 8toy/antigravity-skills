@@ -4,6 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILLS_DIR="${SKILLS_DIR:-$HOME/.claude/skills}"
 IG_DIR="${IG_DIR:-$HOME/.claude/instagram}"
+YT_DIR="${YT_DIR:-$HOME/.claude/youtube}"
 
 WITH_ANIM_SETUP=0
 WITH_ANIM_VOICE=0
@@ -34,11 +35,11 @@ for arg in "$@"; do
       cat <<'EOF'
 Usage: bash install.sh [options]
 
-Links all 4 skill suites (lemo-opuscar, docucast, 16 animation styles, 13 Instagram skills)
-into ~/.claude/skills/ (override with SKILLS_DIR=/path).
+Links all 5 skill suites (lemo-opuscar, docucast, 16 animation styles, 13 Instagram skills,
+11 YouTube skills) into ~/.claude/skills/ (override with SKILLS_DIR=/path).
 
 Options:
-  --rust              Build rust-cli (ag-ig + ag-lemo) release binaries and link to ~/.local/bin/
+  --rust              Build rust-cli (ag-ig + ag-lemo + ag-yt) release binaries and link to ~/.local/bin/
   --lemo-deps         Install lemo-opuscar core Node/Playwright/Python packages
   --animation-setup   Install animation-skills kit deps (Three.js, Playwright Chromium, GSAP)
   --animation-voice   Same as --animation-setup plus optional ~1 GB local English voice models
@@ -54,9 +55,9 @@ EOF
   esac
 done
 
-mkdir -p "$SKILLS_DIR" "$IG_DIR"
+mkdir -p "$SKILLS_DIR" "$IG_DIR" "$YT_DIR"
 
-echo "${BOLD}${CYAN}==> Installing antigravity-skills (31 skills)${RESET}"
+echo "${BOLD}${CYAN}==> Installing antigravity-skills (42 skills)${RESET}"
 
 # 1. docucast (1 skill)
 ln -sfn "$ROOT/docucast" "$SKILLS_DIR/docucast"
@@ -86,7 +87,17 @@ for d in "$ROOT/instagram-skills/skills"/ig-*; do
   IG_COUNT=$((IG_COUNT + 1))
 done
 
-TOTAL_COUNT=$((2 + ANIM_COUNT + IG_COUNT))
+# 5. youtube-skills (11 skills)
+YT_COUNT=0
+for d in "$ROOT/youtube-skills/skills"/yt-*; do
+  [ -d "$d" ] || continue
+  name="$(basename "$d")"
+  ln -sfn "$d" "$SKILLS_DIR/$name"
+  echo "  ${GREEN}✓${RESET} linked /$name"
+  YT_COUNT=$((YT_COUNT + 1))
+done
+
+TOTAL_COUNT=$((2 + ANIM_COUNT + IG_COUNT + YT_COUNT))
 
 if [ "$WITH_ANIM_SETUP" -eq 1 ]; then
   echo ""
@@ -113,14 +124,16 @@ fi
 RUST_LINKED=0
 if [ "$WITH_RUST" -eq 1 ]; then
   echo ""
-  echo "${BOLD}${CYAN}==> Building Rust CLIs (ag-ig + ag-lemo)...${RESET}"
+  echo "${BOLD}${CYAN}==> Building Rust CLIs (ag-ig + ag-lemo + ag-yt)...${RESET}"
   cargo build --release --manifest-path "$ROOT/rust-cli/Cargo.toml"
   mkdir -p "$HOME/.local/bin"
   ln -sfn "$ROOT/rust-cli/target/release/ag-ig" "$HOME/.local/bin/ag-ig"
   ln -sfn "$ROOT/rust-cli/target/release/ag-lemo" "$HOME/.local/bin/ag-lemo"
+  ln -sfn "$ROOT/rust-cli/target/release/ag-yt" "$HOME/.local/bin/ag-yt"
   RUST_LINKED=1
   echo "  ${GREEN}✓${RESET} linked $HOME/.local/bin/ag-ig"
   echo "  ${GREEN}✓${RESET} linked $HOME/.local/bin/ag-lemo"
+  echo "  ${GREEN}✓${RESET} linked $HOME/.local/bin/ag-yt"
 fi
 
 cat <<EOF
@@ -137,7 +150,7 @@ ${BOLD}HOW TO USE${RESET}
             sh "$ROOT/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh" deps
 
   ${CYAN}2. Documentaries (docucast)${RESET}
-     "Make a docucast documentary about how UPI works"
+     "Make a docucast documentary about the Panama Papers"
      ${DIM}Setup check:${RESET} zsh "$ROOT/docucast/scripts/setup.sh" check
 
   ${CYAN}3. Code-Animated Reels/Shorts (16 styles)${RESET}
@@ -152,23 +165,28 @@ ${BOLD}HOW TO USE${RESET}
      ${DIM}Optional voice profile:${RESET} copy "$ROOT/instagram-skills/templates/voice.md"
                              to "$IG_DIR/voice.md"
 
-  ${CYAN}5. Fast Rust CLIs (ag-ig + ag-lemo)${RESET}
+  ${CYAN}5. YouTube Studio & Scripts (11 skills)${RESET}
+     "/yt-script panama papers"
+     "/yt-package lint my title and thumbnail pairing"
+     "/yt-chapters validate chapters from my transcript"
+     ${DIM}Optional voice profile:${RESET} copy "$ROOT/youtube-skills/templates/voice.md"
+                             to "$YT_DIR/voice.md"
+
+  ${CYAN}6. Fast Rust CLIs (ag-ig + ag-lemo + ag-yt)${RESET}
 EOF
 
 if [ "$RUST_LINKED" -eq 1 ]; then
-  echo "     ${GREEN}✓ Installed at:${RESET} $HOME/.local/bin/ag-ig & $HOME/.local/bin/ag-lemo"
+  echo "     ${GREEN}✓ Installed at:${RESET} $HOME/.local/bin/{ag-ig,ag-lemo,ag-yt}"
 else
-  echo "     ${YELLOW}Tip:${RESET} run 'bash install.sh --rust' to compile ag-ig (3.3 MB) & ag-lemo (1.1 MB)"
+  echo "     ${YELLOW}Tip:${RESET} run 'bash install.sh --rust' to compile ag-ig, ag-lemo & ag-yt"
 fi
 
 cat <<EOF
      ag-lemo search "paper"
-     ag-lemo info watercolor
-     ag-lemo check
-     ag-lemo new watercolor my-film
      ag-lemo srt cues.json out.srt --check
      ag-ig hookscore --hook "Stop using AI like a 2024 chatbot before 2027 starts."
-     ag-ig humanize draft.txt --report
+     ag-yt hookscore --hook "Stop believing Einstein failed math before you see his 1896 report card."
+     ag-yt title --title "The Panama Papers Split Verdict of 2026" --thumb "28 FREE. \$83M."
 
 ${BOLD}──────────────────────────────────────────────────────────────────────${RESET}
   ${BOLD}Packaged & Maintained by 8toy${RESET}

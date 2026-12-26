@@ -1,24 +1,24 @@
 <div align="center">
 
 <a href="https://github.com/8toy/antigravity-skills">
-  <img src="docs/images/hero-banner.png" width="100%" alt="antigravity-skills — 31 AI Agent Skills across 4 suites + 2 standalone Rust CLIs (ag-ig & ag-lemo)" />
+  <img src="docs/images/hero-banner.png" width="100%" alt="antigravity-skills — 42 AI Agent Skills across 5 suites + 3 standalone Rust CLIs (ag-ig, ag-yt & ag-lemo)" />
 </a>
 
 <br />
 
-<img src="docs/images/animated-tagline.svg" width="84%" alt="31 AI Agent Skills · 2 Rust CLIs · 100 Lemo-Opuscar Film Styles · Up to 13.7x Faster" />
+<img src="docs/images/animated-tagline.svg" width="88%" alt="42 AI Agent Skills · 5 Suites · 3 Rust CLIs · 100 Film Styles · Up to 13.7x Faster" />
 
 <br /><br />
 
 <p>
-  <strong>Stop rewriting creator prompts: 31 skills, 4 suites, 2 Rust CLIs.</strong><br />
-  100 pure-code film styles, layered documentaries, 16 animated short templates, and Instagram growth — one symlink install.
+  <strong>Stop rewriting creator prompts: 42 skills, 5 suites, 3 Rust CLIs.</strong><br />
+  100 pure-code film styles, layered documentaries, 16 animated short templates, Instagram &amp; YouTube growth — one symlink install.
 </p>
 
 <p>
   <a href="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml"><img src="https://github.com/8toy/antigravity-skills/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="#stats--benchmarks"><img src="https://img.shields.io/badge/Skills-31_(4_Suites)-38BDF8?style=for-the-badge" alt="31 Skills" /></a>
-  <a href="#rust-clis"><img src="https://img.shields.io/badge/Rust_CLIs-ag--ig_%2B_ag--lemo-F59E0B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust CLIs" /></a>
+  <a href="#stats--benchmarks"><img src="https://img.shields.io/badge/Skills-42_(5_Suites)-38BDF8?style=for-the-badge" alt="42 Skills" /></a>
+  <a href="#stats--benchmarks"><img src="https://img.shields.io/badge/Rust_CLIs-ag--ig_%2B_ag--yt_%2B_ag--lemo-EF4444?style=for-the-badge&logo=rust&logoColor=white" alt="3 Rust CLIs" /></a>
   <a href="#upstream-credits--licenses"><img src="https://img.shields.io/badge/License-MIT_%2F_CC_BY--NC_4.0-10B981?style=for-the-badge" alt="Mixed Licenses" /></a>
   <a href="https://t.me/PythonBotz"><img src="https://img.shields.io/badge/Telegram-PythonBotz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
   <a href="https://t.me/TagCost"><img src="https://img.shields.io/badge/Owner-%40TagCost-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white" alt="Owner @TagCost" /></a>
@@ -29,6 +29,7 @@
 </p>
 
 <p>
+  <a href="#-youtube-skills"><strong>YouTube</strong></a> &nbsp;·&nbsp;
   <a href="#-lemo-opuscar"><strong>Lemo-Opuscar</strong></a> &nbsp;·&nbsp;
   <a href="#-docucast"><strong>docucast</strong></a> &nbsp;·&nbsp;
   <a href="#-animation-skills"><strong>Animations</strong></a> &nbsp;·&nbsp;
@@ -38,7 +39,99 @@
   <a href="#upstream-credits--licenses"><strong>Licenses</strong></a>
 </p>
 
+<br />
+
+<img src="docs/images/animated-pipeline.svg" width="100%" alt="Animated 6-stage creator pipeline: Script & Hooks → Real Geo & Evidence → Analog Paper-Cuts → Human Voice → Remotion + QA → 16:9 & 9:16 Pack" />
+
 </div>
+
+<img src="docs/images/animated-divider.svg" width="100%" alt="" />
+
+## 📺 youtube-skills
+
+<a href="youtube-skills/"><img src="docs/images/card-youtube.png" width="100%" alt="youtube-skills — 11 YouTube workflows paired with ag-yt 2.7 MB Rust CLI" /></a>
+
+**11 end-to-end YouTube workflows paired with `ag-yt` (`2.7 MB` Rust CLI) — zero runtime dependencies, up to `9.6×` faster than Python 3, `100%` exact JSON parity.** Score hooks against **21 formulas**, lint title + thumbnail pairings for mobile/desktop cuts, trim dead air, analyze retention CSVs, extract Shorts, and validate chapters completely offline.
+
+<table>
+<tr>
+<th align="center" width="56%">YouTube Documentary Demo (<code>16:9</code> · <code>4:18</code> · 52 Cuts)</th>
+<th align="center" width="44%">Mobile-Safe Thumbnail (<code>100/100</code> Lint)</th>
+</tr>
+<tr>
+<td align="center">
+  <img src="docs/images/panama-yt-demo.gif" width="100%" alt="Animated preview of The Panama Papers Split Verdict of 2026 YouTube documentary: skyline hook, analog John Doe paper-cut, real 191-country Natural Earth map, verdict split dashboard, and 2026 $83M bank fines clipping" />
+  <br /><sub><strong>Real Geography (Natural Earth 50m)</strong> · <strong>9-Emotion Voice</strong> · <code>-14.5 LUFS</code></sub>
+</td>
+<td align="center">
+  <img src="docs/images/panama-yt-thumb.jpg" width="100%" alt="Panama Papers YouTube split thumbnail: 28 FREE. vs $83M. IN 91 DAYS" />
+  <br /><sub>Paired with <em>"The Panama Papers Split Verdict of 2026"</em> (39 chars · zero word overlap)</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Preview Analog Paper-Cuts Showcase &amp; Vertical Companion Reel (<code>9:16</code>)</strong></summary>
+
+<br />
+
+![4 real analog scanned-style paper-cuts: John Doe $0 paid, global fallout, 2026 $83M bank fines, and 28 acquitted](docs/images/panama-papercuts.jpg)
+
+<p align="center">
+  <img src="docs/images/panama-reel-demo.gif" width="250" alt="Vertical 9:16 Panama Papers companion Reel combining /vox paper-cuts, shell-layer animation, Natural Earth map, and verdict bars" />
+  <br /><sub>Companion <code>9:16</code> Reel (<code>50.8s</code> · <strong>22 cuts</strong> · <code>-14.1 LUFS</code> · <code>0</code> caption overlaps) built from the same script using <code>/yt-script</code> + <code>/ig-reel</code> + <code>/vox</code></sub>
+</p>
+
+</details>
+
+```text
+$ ag-yt title --title "The Panama Papers Split Verdict of 2026" --thumb "28 FREE. $83M."
+
+  "The Panama Papers Split Verdict of 2026"
+  39 chars   score 100/100
+    ok              39 characters, inside the 60-character desktop cut
+    ok              carries a concrete figure (2026)
+    ok              thumbnail and title carry different words
+
+$ ag-yt hookscore --hook "Before you say the Panama Papers failed, why did 2026 cost two banks $83 million? Wait, in just 91 days, New York regulators hit them hard."
+
+  Before you say the Panama Papers failed, why did 2026 cost two banks $83 million? Wait, in just 91 days, New York regulators hit them hard.
+  ------------------------------------------------------------------------
+    SPECIFICITY  100  ####################
+    ADDRESS       76  ###############
+    STAKES        88  #################
+    CURIOSITY     58  ###########
+    BREVITY       86  #################
+    VERDICT       72  STRONG
+    formula      The Warning  (1 pattern matched)
+    weakest      CURIOSITY - cut the half of the sentence that answers itself
+```
+
+<details>
+<summary><strong>All 11 YouTube skills &amp; <code>ag-yt</code> subcommands</strong></summary>
+
+<br />
+
+| Skill | Purpose | Companion Tool |
+| --- | --- | --- |
+| `yt-script` | Full spoken script with `[ON SCREEN]` beats &amp; 21 hook formulas | `ag-yt hookscore`, `hooks.json` |
+| `yt-package` | Title + thumbnail pairing linter (desktop 60c / mobile 40c / overlap) | `ag-yt title` |
+| `yt-edit` | Transcript dead-air &amp; retake cut-list (EDL) | `deadair.py` |
+| `yt-comment` | Comment triage &amp; high-signal replies | — |
+| `yt-plan` | Weekly YouTube publishing &amp; packaging calendar | — |
+| `yt-viral` | Outlier ranking &amp; niche swipe file | `swipe.py` |
+| `yt-retention` | Audience retention CSV drop-off analyzer | `retention.py` |
+| `yt-shorts` | Extract high-hook Shorts from long-form scripts | — |
+| `yt-seo` | Copy-ready description, tags &amp; target search queries | — |
+| `yt-chapters` | Validated YouTube timestamp chapters (`00:00` rules) | `chapters.py` |
+| `yt-audit` | Full channel audit ending in one highest-leverage fix | — |
+
+| Command | Action |
+| --- | --- |
+| `ag-yt hookscore [file] [--hook "..."] [--json]` | Scores hooks across 5 properties + 21 embedded formulas (**3.2× faster**) |
+| `ag-yt title [file] [--title "..."] [--thumb "..."] [--json]` | Lints title length, mobile cut, caps, vague words &amp; thumb overlap (**9.6× faster**) |
+
+</details>
 
 <img src="docs/images/animated-divider.svg" width="100%" alt="" />
 
@@ -99,7 +192,7 @@ $ ag-lemo search "paper"
 
 <p align="center">
   <img src="docs/images/newton-demo.gif" width="88%" alt="Animated V2 preview of 7:54 Isaac Newton documentary: AI apple orchard, /vox England paper map, torn paper-cut evidence, AI prism rainbow beam, Lemo-Opuscar cannonball orbit, and Royal Mint crisis" />
-  <br /><sub>Real <strong><code>7:54</code></strong> <strong>Isaac Newton V2</strong> documentary (<strong>54 cuts</strong>) combining <strong>all 4 suites</strong> · <strong>12 AI plates</strong> · <strong>17 Wikimedia sources</strong> · <strong>6 Vox paper-cuts</strong> · <strong>8 code animations</strong> · <code>-14.9 LUFS</code></sub>
+  <br /><sub>Real <strong><code>7:54</code></strong> <strong>Isaac Newton V2</strong> documentary (<strong>54 cuts</strong>) · <strong>12 AI plates</strong> · <strong>17 Wikimedia sources</strong> · <strong>6 Vox paper-cuts</strong> · <strong>8 code animations</strong> · <code>-14.9 LUFS</code></sub>
 </p>
 
 <details>
@@ -263,23 +356,25 @@ game.
 ## Stats &amp; Benchmarks
 
 <p align="center">
-  <img src="docs/images/repo-stats.png" width="100%" alt="Repository Stats Snapshot: 31 bundled skills, 2 Rust CLIs, 13.7x peak speedup, 3,089 lines of Rust, 154 slop terms" />
+  <img src="docs/images/repo-stats.png" width="100%" alt="Repository Stats Snapshot: 42 bundled skills, 3 Rust CLIs, 13.7x peak speedup, 3,624 lines of Rust, 154 slop terms" />
 </p>
 
 <p align="center">
-  <img src="docs/images/benchmark-rust-vs-py.png" width="100%" alt="ag-ig Rust vs Python 3 wall-clock execution time benchmark chart" />
+  <img src="docs/images/benchmark-rust-vs-py.png" width="100%" alt="ag-lemo, ag-ig, and ag-yt Rust CLIs vs Python 3 wall-clock execution time benchmark chart" />
 </p>
 
 | Binary | Tool | Python 3 | Rust | Speedup | Parity Check |
 | --- | --- | ---: | ---: | ---: | --- |
 | `ag-lemo` | `srt` | `58.9 ms` | **`4.3 ms`** | **13.7×** | byte-for-byte identical SRT |
 | `ag-ig` | `hookscore` | `75.3 ms` | **`7.8 ms`** | **9.6×** | `94.8 STRONG` |
+| `ag-yt` | `title` | `49.3 ms` | **`5.1 ms`** | **9.6×** | `100/100` exact JSON match |
 | `ag-ig` | `caption` | `64.7 ms` | **`9.9 ms`** | **6.5×** | `731c READY` |
 | `ag-ig` | `beats` | `61.9 ms` | **`12.4 ms`** | **5.0×** | `127w / 46.18s` |
+| `ag-yt` | `hookscore` | `53.6 ms` | **`16.8 ms`** | **3.2×** | `72 STRONG` exact JSON match |
 | `ag-ig` | `detect` | `91.2 ms` | **`54.2 ms`** | **1.7×** | `84.4 PASS` |
 | `ag-ig` | `humanize` / `swipe` | exact match | exact match | — | identical cleaned text / TSV rank |
 
-<sub>Measured on Linux x86_64. Rust test suite: `cargo test --locked --manifest-path rust-cli/Cargo.toml` (**9/9 passing**).</sub>
+<sub>Measured on Linux x86_64 (release binaries: <code>ag-ig 3.3 MB</code> · <code>ag-yt 2.7 MB</code> · <code>ag-lemo 1.1 MB</code>). Rust test suite: <code>cargo test --locked --manifest-path rust-cli/Cargo.toml</code> (<strong>13/13 passing</strong>).</sub>
 
 <img src="docs/images/animated-divider.svg" width="100%" alt="" />
 
@@ -289,13 +384,13 @@ game.
 
 | Requirement | Needed For | Notes |
 | --- | --- | --- |
-| `git` + `bash` | Base install (all 31 skills) | macOS, Linux, or Windows (WSL / Git Bash) |
+| `git` + `bash` | Base install (all 42 skills) | macOS, Linux, or Windows (WSL / Git Bash) |
 | `python3` (`3.11+`) | Python helpers &amp; media pipelines | Included on most systems |
 | `node` (`20+`) + `ffmpeg` | Rendering video/animation suites | `ffmpeg 7+` recommended for `lemo-opuscar` |
 | `zsh` | `docucast` setup script | Optional (`--docucast-check`) |
-| `rustc` / `cargo` | Optional Rust CLIs (`ag-ig`, `ag-lemo`) | Only required if passing `--rust` |
+| `rustc` / `cargo` | Optional Rust CLIs (`ag-ig`, `ag-yt`, `ag-lemo`) | Only required if passing `--rust` |
 
-### Step 1 — Clone &amp; Link All 31 Skills
+### Step 1 — Clone &amp; Link All 42 Skills
 
 ```bash
 git clone https://github.com/8toy/antigravity-skills.git ~/antigravity-skills
@@ -305,14 +400,14 @@ bash install.sh
 
 > Using a private fork or already logged into GitHub CLI? Clone with `gh repo clone 8toy/antigravity-skills ~/antigravity-skills`.
 
-`install.sh` symlinks all **31 skills** (`lemo-opuscar`, `docucast`, 16 `animation-skills`, and 13 `instagram-skills`) into `~/.claude/skills/` and prints a quick-start usage guide with creator credit once complete.
+`install.sh` symlinks all **42 skills** (`lemo-opuscar`, `docucast`, 16 `animation-skills`, 13 `instagram-skills`, and 11 `youtube-skills`) into `~/.claude/skills/` and prints a quick-start usage guide with creator credit once complete.
 
 ### Step 2 — Install Optional Rust CLIs &amp; Suite Dependencies
 
 Pick only the suites you plan to render or accelerate:
 
 ```bash
-# Fast Rust CLIs (ag-ig 3.3 MB + ag-lemo 1.1 MB)
+# Fast Rust CLIs (ag-ig 3.3 MB + ag-yt 2.7 MB + ag-lemo 1.1 MB)
 bash install.sh --rust
 
 # Everything in one command
@@ -321,48 +416,51 @@ bash install.sh --rust --lemo-deps --animation-setup --docucast-check
 
 | Flag | Action |
 | --- | --- |
-| *(none)* | Symlinks all 31 skills into `~/.claude/skills/` (override with `SKILLS_DIR=/path`) |
-| `--rust` | Builds `ag-ig` + `ag-lemo` in release mode and links both into `~/.local/bin/` |
+| *(none)* | Symlinks all 42 skills into `~/.claude/skills/` (override with `SKILLS_DIR=/path`) |
+| `--rust` | Builds `ag-ig` + `ag-yt` + `ag-lemo` in release mode and links all 3 into `~/.local/bin/` |
 | `--lemo-deps` | Installs `lemo-opuscar` core packages (`three`, `playwright-core`, Chromium, Python venv) |
 | `--animation-setup` | Installs `animation-skills` kit deps (`Three.js`, Playwright Chromium, GSAP) |
 | `--animation-voice` | Same as `--animation-setup` plus optional ~1 GB local English voice models |
 | `--docucast-check` | Runs `zsh docucast/scripts/setup.sh check` to verify local tools |
 | `-h`, `--help` | Prints CLI usage and available flags |
 
-> **PATH tip:** If `ag-ig` or `ag-lemo` returns `command not found`, add `~/.local/bin` to your shell profile (`~/.bashrc` or `~/.zshrc`):
+> **PATH tip:** If `ag-ig`, `ag-yt`, or `ag-lemo` returns `command not found`, add `~/.local/bin` to your shell profile (`~/.bashrc` or `~/.zshrc`):
 > ```bash
 > export PATH="$HOME/.local/bin:$PATH"
 > ```
 
 ### Step 3 — Custom Agent Folder (Optional)
 
-Default install targets `~/.claude/skills/`. Override `SKILLS_DIR` (and optionally `IG_DIR` for Instagram templates) for any other `SKILL.md`-compatible agent:
+Default install targets `~/.claude/skills/`. Override `SKILLS_DIR`, `IG_DIR`, or `YT_DIR` for any other `SKILL.md`-compatible agent:
 
 ```bash
 # Custom skills directory (Antigravity, Codex, Cursor, Windsurf, etc.)
 SKILLS_DIR="/path/to/your/agent/skills" bash install.sh
 
-# Optional: copy the Instagram voice profile template
+# Optional: copy voice profile templates
 cp ~/antigravity-skills/instagram-skills/templates/voice.md ~/.claude/instagram/voice.md
+cp ~/antigravity-skills/youtube-skills/templates/voice.md ~/.claude/youtube/voice.md
 ```
 
 ### Step 4 — Verify &amp; Run Your First Prompt
 
 ```bash
-# Confirm all 31 skill symlinks exist (no broken links)
+# Confirm all 42 skill symlinks exist (no broken links)
 ls -1 ~/.claude/skills | wc -l
 find ~/.claude/skills -maxdepth 1 -xtype l
 
 # Test Rust CLIs (if installed with --rust)
 ag-lemo check
 ag-ig hookscore --hook "Stop calling Newton just the apple guy before you hear 1699."
+ag-yt title --title "The Panama Papers Split Verdict of 2026" --thumb "28 FREE. \$83M."
 ```
 
 Then trigger any suite directly in your agent chat:
 
 ```text
+"/yt-script write a 4-minute documentary script on the Panama Papers"
 "Make a 45-second film in the Watercolor Brush style about coffee"
-"Make a 7-minute docucast documentary about Isaac Newton"
+"Make a 7-minute docucast documentary about the Panama Papers"
 "/vox map explainer: why planes avoid Tibet"
 "/ig-reel write a Reel about AI agents in 2027"
 ```
@@ -375,14 +473,14 @@ Then trigger any suite directly in your agent chat:
 **Update to the latest version:**
 ```bash
 cd ~/antigravity-skills && git pull && bash install.sh
-# Add --rust if you also want to rebuild ag-ig and ag-lemo
+# Add --rust if you also want to rebuild ag-ig, ag-yt, and ag-lemo
 ```
 
 **Uninstall cleanly (keeps unrelated skills untouched):**
 ```bash
 # Remove only symlinks pointing into ~/antigravity-skills
 find ~/.claude/skills -maxdepth 1 -type l -lname "$HOME/antigravity-skills/*" -delete
-rm -f ~/.local/bin/ag-ig ~/.local/bin/ag-lemo
+rm -f ~/.local/bin/ag-ig ~/.local/bin/ag-yt ~/.local/bin/ag-lemo
 rm -rf ~/antigravity-skills
 ```
 
@@ -395,21 +493,21 @@ rm -rf ~/antigravity-skills
 <details>
 <summary><strong>What was ported to Rust vs kept in native runtimes?</strong></summary>
 
-`ag-ig` (`3.3 MB`) ports all 6 Instagram CLI tools (`hookscore`, `beats`, `caption`, `humanize`, `detect`, `swipe`). `ag-lemo` (`1.1 MB`) ports the embedded 100-style index (`list`, `search`, `info`), environment checks (`check`), project scaffolding (`new`), and exact `core/render/srt.py` export/validation (`srt`). Browser/WebGL rendering (Playwright Chromium, Three.js, Remotion), `ffmpeg`, Whisper, and Kokoro remain in their native runtimes.
+`ag-ig` (`3.3 MB`) ports all 6 Instagram CLI tools (`hookscore`, `beats`, `caption`, `humanize`, `detect`, `swipe`). `ag-yt` (`2.7 MB`) ports YouTube hook scoring across 21 formulas (`hookscore`) and title + thumbnail pairing lint (`title`). `ag-lemo` (`1.1 MB`) ports the embedded 100-style index (`list`, `search`, `info`), environment checks (`check`), project scaffolding (`new`), and exact `core/render/srt.py` export/validation (`srt`). Browser/WebGL rendering (Playwright Chromium, Three.js, Remotion), `ffmpeg`, Whisper, and Kokoro remain in their native runtimes.
 
 </details>
 
 <details>
 <summary><strong>Do I need Rust installed to use the skills?</strong></summary>
 
-No — all skills work with Python 3 / Node.js directly. Passing `--rust` builds the optional `ag-ig` and `ag-lemo` binaries for instant offline execution.
+No — all skills work with Python 3 / Node.js directly. Passing `--rust` builds the optional `ag-ig`, `ag-yt`, and `ag-lemo` binaries for instant offline execution.
 
 </details>
 
 <details>
-<summary><strong>Does this auto-post or scrape Instagram?</strong></summary>
+<summary><strong>Does this auto-post or scrape Instagram / YouTube?</strong></summary>
 
-No. All Instagram skills generate copy-ready outputs only; posting and outreach remain manual (or via Instagram's own approved tools).
+No. All Instagram and YouTube skills generate copy-ready outputs only; posting, uploads, and outreach remain manual (or via the platforms' own approved tools).
 
 </details>
 
@@ -418,14 +516,15 @@ No. All Instagram skills generate copy-ready outputs only; posting and outreach 
 
 ```text
 .
-├── .github/workflows/ci.yml    # CI: cargo test --locked (9/9), 31 symlinks, README links
+├── .github/workflows/ci.yml    # CI: cargo test --locked (13/13), 42 symlinks, README links
 ├── .gitattributes              # Vendored suites excluded; rust-cli/src/**/*.rs tracked
 ├── LICENSE                     # Root MIT License (packaging & Rust CLIs)
 ├── CONTRIBUTING.md             # PR workflow & local checks
-├── install.sh                  # Unified installer (31 skills + optional --rust / --lemo-deps)
-├── rust-cli/                   # Standalone Rust CLIs: ag-ig (3.3 MB) + ag-lemo (1.1 MB)
-├── docs/images/                # Hero banner, pillar cards, GIFs, charts & footer card
+├── install.sh                  # Unified installer (42 skills + optional --rust / --lemo-deps)
+├── rust-cli/                   # Standalone Rust CLIs: ag-ig (3.3M) + ag-yt (2.7M) + ag-lemo (1.1M)
+├── docs/images/                # Hero banner, animated SVGs, GIFs, pillar cards & charts
 ├── LICENSES/                   # Full upstream license texts (MIT, CC BY-NC 4.0, CC BY 4.0)
+├── youtube-skills/             # 11 YouTube skills + stdlib Python tools (upstream, MIT)
 ├── lemo-opuscar/               # Lean 100-style pure-code film studio (CC BY-NC 4.0 docs / MIT code)
 ├── docucast/                   # Layered documentary suite (upstream, MIT)
 ├── animation-skills/           # 16 code-animated video styles + kit/ (upstream, MIT)
@@ -455,6 +554,8 @@ No. All Instagram skills generate copy-ready outputs only; posting and outreach 
 
 Each bundled upstream project retains its own original license and copyright notices under [`LICENSES/`](LICENSES/) and inside its suite folder:
 
+- **`youtube-agent-skill`** — MIT License, Copyright (c) 2026 Jake Schincariol ([`LICENSES/youtube-agent-skill.MIT.txt`](LICENSES/youtube-agent-skill.MIT.txt)) · <https://github.com/Jakeschincariol/youtube-agent-skill>
+  - **Changes made:** Bundled under `youtube-skills/`; added the standalone `ag-yt` Rust CLI companion (`rust-cli/src/yt/main.rs`) with 100% JSON parity and `install.sh` integration.
 - **Lemo-Opuscar by Lemomo (LemoLab)** — <https://github.com/lemomo-ai/lemo-opuscar>
   - **Docs (`*.md`):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) ([`LICENSES/lemo-opuscar-CC-BY-NC-4.0.txt`](LICENSES/lemo-opuscar-CC-BY-NC-4.0.txt))
   - **Code (`core/`, `tools/`, `plugin/`):** MIT License ([`LICENSES/lemo-opuscar-MIT.txt`](LICENSES/lemo-opuscar-MIT.txt))
@@ -465,4 +566,4 @@ Each bundled upstream project retains its own original license and copyright not
 - **`claude-animation-skills`** — MIT License, Copyright (c) 2026 Artem Novitckii ([`LICENSES/claude-animation-skills.MIT.txt`](LICENSES/claude-animation-skills.MIT.txt)) · <https://github.com/artemnovitckii/claude-animation-skills>
 - **`instagram-agent-skill`** — MIT License, Copyright (c) 2026 Jake Schincariol ([`LICENSES/instagram-agent-skill.MIT.txt`](LICENSES/instagram-agent-skill.MIT.txt)) · <https://github.com/Jakeschincariol/instagram-agent-skill>
 
-Repository packaging (`README.md`, `install.sh`, `CONTRIBUTING.md`, `.gitignore`, `.gitattributes`, CI workflow), custom showcase graphics, and the `rust-cli/` binaries (`ag-ig`, `ag-lemo`) are licensed under the **MIT License** ([`LICENSE`](LICENSE)).
+Repository packaging (`README.md`, `install.sh`, `CONTRIBUTING.md`, `.gitignore`, `.gitattributes`, CI workflow), custom showcase graphics, and the `rust-cli/` binaries (`ag-ig`, `ag-yt`, `ag-lemo`) are licensed under the **MIT License** ([`LICENSE`](LICENSE)).

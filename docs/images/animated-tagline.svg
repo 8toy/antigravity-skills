@@ -1,28 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 54" width="940" height="54" role="img" aria-label="antigravity-skills highlights">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 54" width="980" height="54" role="img" aria-label="antigravity-skills highlights">
   <style>
     .line {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       text-anchor: middle;
       opacity: 0;
-      animation: cycle 12s infinite;
+      animation: cycle 15s infinite;
     }
     .l1 { fill: #38BDF8; animation-delay: 0s; }
-    .l2 { fill: #F59E0B; animation-delay: 3s; }
-    .l3 { fill: #D4B064; animation-delay: 6s; }
-    .l4 { fill: #34D399; animation-delay: 9s; }
+    .l2 { fill: #EF4444; animation-delay: 3s; }
+    .l3 { fill: #F59E0B; animation-delay: 6s; }
+    .l4 { fill: #D4B064; animation-delay: 9s; }
+    .l5 { fill: #34D399; animation-delay: 12s; }
     @keyframes cycle {
       0%   { opacity: 0; transform: translateY(8px); }
-      5%   { opacity: 1; transform: translateY(0px); }
-      21%  { opacity: 1; transform: translateY(0px); }
-      26%  { opacity: 0; transform: translateY(-8px); }
+      4%   { opacity: 1; transform: translateY(0px); }
+      17%  { opacity: 1; transform: translateY(0px); }
+      21%  { opacity: 0; transform: translateY(-8px); }
       100% { opacity: 0; transform: translateY(-8px); }
     }
   </style>
-  <rect x="40" y="6" width="860" height="42" rx="21" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
-  <text x="470" y="34" class="line l1">31 AI Agent Skills · 4 Suites · 1 Symlink Install</text>
-  <text x="470" y="34" class="line l2">2 Rust CLIs · ag-ig (3.3 MB) + ag-lemo (1.1 MB)</text>
-  <text x="470" y="34" class="line l3">100 Lemo-Opuscar Film Styles · Pure Code, Zero Video API</text>
-  <text x="470" y="34" class="line l4">Up to 13.7x Faster in Rust · 9/9 Unit Tests Passing</text>
+  <rect x="20" y="6" width="940" height="42" rx="21" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="20" y="6" width="940" height="42" rx="21" fill="none" stroke="url(#glow)" stroke-width="1.5" opacity="0.55"/>
+  <defs>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <text x="490" y="34" class="line l1">42 AI Agent Skills · 5 Creator Suites · 1 Symlink Install</text>
+  <text x="490" y="34" class="line l2">NEW: YouTube Suite (11 Skills) + ag-yt Rust CLI (100/100 Lint)</text>
+  <text x="490" y="34" class="line l3">3 Rust CLIs · ag-ig (3.3 MB) · ag-yt (2.7 MB) · ag-lemo (1.1 MB)</text>
+  <text x="490" y="34" class="line l4">100 Film Styles · Real Natural Earth Maps · Analog Paper-Cuts</text>
+  <text x="490" y="34" class="line l5">Up to 13.7x Faster in Rust · 13/13 Cargo Tests Passing</text>
 </svg>

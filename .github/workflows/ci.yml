@@ -25,7 +25,7 @@ jobs:
           bash -n install.sh
           TMP="$(mktemp -d)"
           SKILLS_DIR="$TMP/skills" bash install.sh
-          test "$(find "$TMP/skills" -maxdepth 1 -type l | wc -l)" -eq 31
+          test "$(find "$TMP/skills" -maxdepth 1 -type l | wc -l)" -eq 42
           test -z "$(find "$TMP/skills" -xtype l)"
       - name: Check README local links and images
         run: |

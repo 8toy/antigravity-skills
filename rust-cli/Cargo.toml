@@ -2,7 +2,7 @@
 name = "ag-ig"
 version = "0.1.0"
 edition = "2021"
-description = "Fast single-binary Rust CLIs for antigravity-skills: ag-ig (Instagram tools) and ag-lemo (Lemo-Opuscar style index, checks, scaffold, SRT)."
+description = "Fast single-binary Rust CLIs for antigravity-skills: ag-ig (Instagram), ag-lemo (Lemo-Opuscar), and ag-yt (YouTube hookscore & title linter)."
 license = "MIT"
 
 [[bin]]
@@ -12,6 +12,10 @@ path = "src/main.rs"
 [[bin]]
 name = "ag-lemo"
 path = "src/lemo/main.rs"
+
+[[bin]]
+name = "ag-yt"
+path = "src/yt/main.rs"
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
