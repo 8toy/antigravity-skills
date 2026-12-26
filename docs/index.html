@@ -28,6 +28,7 @@
 
       <nav class="nav" id="site-nav" aria-label="Primary">
         <a href="#suites">Suites</a>
+        <a href="#flowcharts">Flowcharts</a>
         <a href="#catalog">Catalog</a>
         <a href="#showreel">Showreel</a>
         <a href="#rust">Rust CLIs</a>
@@ -162,14 +163,41 @@
       </div>
     </section>
 
-    <!-- § 02 Interactive Catalog -->
+    <!-- § 02 Interactive Flowcharts -->
+    <section class="section" id="flowcharts">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-index">§ 02 — Flowcharts</div>
+          <div>
+            <h2>How all 42 skills connect.</h2>
+            <p>Technical schematics mapping every skill from raw idea to publish and audit. Select a diagram tab below, then click any node to inspect its input, output, companion CLI, and exact trigger.</p>
+          </div>
+        </div>
+
+        <div class="flow-toolbar">
+          <div class="flow-tabs" role="tablist" aria-label="Workflow flowchart selector">
+            <button class="flow-tab active" type="button" data-flow="master" role="tab" aria-selected="true">Master Map</button>
+            <button class="flow-tab" type="button" data-flow="youtube" role="tab" aria-selected="false">YouTube · 11</button>
+            <button class="flow-tab" type="button" data-flow="instagram" role="tab" aria-selected="false">Instagram · 13</button>
+            <button class="flow-tab" type="button" data-flow="animations" role="tab" aria-selected="false">Animations · 16</button>
+            <button class="flow-tab" type="button" data-flow="studio" role="tab" aria-selected="false">Film &amp; Doc · 2</button>
+          </div>
+          <span class="flow-hint">Click any node to inspect · <span style="color:var(--accent)">red outline</span> = Rust CLI helper</span>
+        </div>
+
+        <div class="flow-board" id="flow-board" aria-live="polite"></div>
+        <div class="flow-inspector" id="flow-inspector"></div>
+      </div>
+    </section>
+
+    <!-- § 03 Interactive Catalog -->
     <section class="section" id="catalog">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 02 — Catalog</div>
+          <div class="section-index">§ 03 — Catalog</div>
           <div>
-            <h2>Every skill and film style, searchable.</h2>
-            <p>Filter by suite or category, search by keyword, or copy any trigger command directly into your agent chat.</p>
+            <h2>Every skill and film style, explained.</h2>
+            <p>Descriptions come directly from each bundled <code>SKILL.md</code>. Click any skill row to expand its input, output, and example prompt—or switch tabs to browse all 99 film styles.</p>
           </div>
         </div>
 
@@ -214,7 +242,7 @@
     <section class="section" id="showreel">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 03 — Showreel</div>
+          <div class="section-index">§ 04 — Showreel</div>
           <div>
             <h2>Rendered output, no mockups.</h2>
             <p>Actual frames, GIF excerpts, analog paper-cuts, and real Natural Earth geography maps produced directly with these skills. Click any plate to inspect full size.</p>
@@ -313,7 +341,7 @@
     <section class="section" id="rust">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 04 — Rust CLIs</div>
+          <div class="section-index">§ 05 — Rust CLIs</div>
           <div>
             <h2>Deterministic helpers, compiled to native code.</h2>
             <p>Browser/WebGL rendering (Playwright, Three.js, Remotion) and <code>ffmpeg</code> remain in their native runtimes. Text scoring, style indexing, SRT validation, and title linting ship as three zero-dependency Rust binaries matching Python output exactly.</p>
@@ -360,7 +388,7 @@
     <section class="section" id="install">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 05 — Install</div>
+          <div class="section-index">§ 06 — Install</div>
           <div>
             <h2>Step-by-step setup.</h2>
             <p>All 42 skills work with plain Python 3 and Node.js. Add <code>--rust</code> only if you want the compiled <code>ag-ig</code>, <code>ag-yt</code>, and <code>ag-lemo</code> binaries.</p>
@@ -440,7 +468,7 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
     <section class="section" id="faq">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 06 — Notes</div>
+          <div class="section-index">§ 07 — Notes</div>
           <div>
             <h2>Common questions &amp; repo layout.</h2>
           </div>
@@ -484,7 +512,7 @@ rm -rf ~/antigravity-skills</code><button class="copy-mini" type="button" data-c
     <section class="section" id="credits" style="border-bottom:1px solid var(--rule-strong)">
       <div class="wrap">
         <div class="section-head">
-          <div class="section-index">§ 07 — Credits</div>
+          <div class="section-index">§ 08 — Credits</div>
           <div>
             <h2>Upstream authors &amp; licenses.</h2>
             <p>Each bundled upstream repository keeps its original license and copyright notice inside its directory and under <code>LICENSES/</code>. Packaging, docs, showcase media, and <code>rust-cli/</code> are MIT.</p>

@@ -875,6 +875,263 @@ h1 em {
   border: 1px dashed var(--rule);
 }
 
+/* Expandable skill details drawer inside Catalog table */
+.catalog-table tr.skill-row {
+  cursor: pointer;
+}
+
+.catalog-table tr.skill-row.expanded td {
+  background: var(--surface);
+  border-bottom-color: transparent;
+}
+
+.catalog-table tr.detail-row td {
+  padding: 0 12px 16px 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 24px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rule);
+  font-size: 13px;
+}
+
+.detail-cell span.dt {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+.detail-cell p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.detail-cell.span-2 {
+  grid-column: span 2;
+}
+
+.detail-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--surface-elev);
+  border: 1px solid var(--rule);
+  padding: 6px 8px 6px 10px;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink);
+}
+
+.row-toggle {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-muted);
+  margin-left: 6px;
+}
+
+/* --------------------------------------------------------------------------
+   § 02 — Architectural Editorial Flowcharts
+   -------------------------------------------------------------------------- */
+.flow-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--rule-strong);
+  margin-bottom: 18px;
+}
+
+.flow-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.flow-tab {
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.flow-tab:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.flow-tab.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.flow-hint {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.flow-board {
+  border: 1px solid var(--rule);
+  background: var(--surface-elev);
+  overflow-x: auto;
+  padding: 18px;
+}
+
+.flow-svg {
+  display: block;
+  width: 100%;
+  min-width: 820px;
+  height: auto;
+}
+
+.flow-svg .stage-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  fill: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.flow-svg .group-box {
+  fill: transparent;
+  stroke: var(--rule);
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+}
+
+.flow-svg .edge {
+  fill: none;
+  stroke: var(--ink-muted);
+  stroke-width: 1.25;
+}
+
+.flow-svg .edge-loop {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.2;
+  stroke-dasharray: 5 4;
+}
+
+.flow-svg .flow-node {
+  cursor: pointer;
+}
+
+.flow-svg .flow-node rect {
+  fill: var(--bg);
+  stroke: var(--rule-strong);
+  stroke-width: 1;
+  transition: fill 0.14s ease, stroke 0.14s ease, stroke-width 0.14s ease;
+}
+
+.flow-svg .flow-node.cli rect {
+  stroke: var(--accent);
+}
+
+.flow-svg .flow-node.selected rect,
+.flow-svg .flow-node:hover rect {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 1.8;
+}
+
+.flow-svg .flow-node.static {
+  cursor: default;
+}
+
+.flow-svg .flow-node.static rect {
+  fill: var(--surface);
+  stroke: var(--rule);
+}
+
+.flow-svg .node-kicker {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  fill: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.flow-svg .flow-node.cli .node-kicker {
+  fill: var(--accent);
+}
+
+.flow-svg .node-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  fill: var(--ink);
+}
+
+.flow-svg .node-sub {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  fill: var(--ink-soft);
+}
+
+.flow-inspector {
+  margin-top: 14px;
+  border-top: 2px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+  padding: 16px 18px;
+  display: grid;
+  grid-template-columns: minmax(190px, 0.9fr) minmax(0, 1.8fr) minmax(0, 1.2fr) auto;
+  gap: 16px 24px;
+  align-items: start;
+}
+
+.flow-insp-col span.lbl {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.flow-insp-col strong {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.flow-insp-col p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.flow-insp-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin-top: 4px;
+}
+
 /* --------------------------------------------------------------------------
    § 03 — Production Showreel (Archival Contact Sheet)
    -------------------------------------------------------------------------- */
@@ -1455,8 +1712,14 @@ h1 em {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .manual-grid {
+  .manual-grid,
+  .flow-inspector,
+  .detail-grid {
     grid-template-columns: 1fr;
+  }
+
+  .detail-cell.span-2 {
+    grid-column: auto;
   }
 }
 
